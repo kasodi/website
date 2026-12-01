@@ -3375,3 +3375,207 @@ nav a:hover {
     min-width: 0;
   }
 }
+
+/* =========================================
+   KASODI — HOMEPAGE HERO SLIDER
+========================================= */
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+/* IMAGE CONTAINER */
+
+.hero-image.hero-slider {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  overflow: hidden;
+  background: #302b24;
+
+  z-index: 0;
+  isolation: isolate;
+}
+
+/* SLIDES */
+
+.hero-image.hero-slider img.hero-slide {
+  position: absolute;
+  inset: 0;
+
+  display: block;
+
+  width: 100%;
+  height: 100%;
+  max-width: none;
+
+  object-fit: cover;
+  object-position: center center;
+
+  border-radius: 0;
+  box-shadow: none;
+
+  visibility: visible;
+  opacity: 0;
+
+  z-index: 0;
+
+  transition: opacity 1.2s ease-in-out;
+}
+
+/* ACTIVE SLIDE */
+
+.hero-image.hero-slider img.hero-slide.is-active {
+  opacity: 1;
+  z-index: 1;
+}
+
+/* IMAGE OVERLAY */
+
+.hero-image.hero-slider::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    90deg,
+    rgba(38, 31, 23, 0.65) 0%,
+    rgba(38, 31, 23, 0.32) 38%,
+    rgba(38, 31, 23, 0.05) 70%
+  );
+
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* HERO TEXT */
+
+.hero .hero-text {
+  position: relative;
+  z-index: 5;
+}
+
+/* SLIDER CONTROLS */
+
+.hero-slider-controls {
+  position: absolute;
+  bottom: 32px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  z-index: 10;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* EDITORIAL LINE INDICATORS */
+
+.hero .hero-slider-controls button.hero-dot {
+  width: 36px;
+  height: 24px;
+  padding: 0;
+
+  display: grid;
+  place-items: center;
+
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+
+  cursor: pointer;
+}
+
+.hero .hero-slider-controls button.hero-dot::before {
+  content: "";
+  display: block;
+
+  width: 36px;
+  height: 2px;
+
+  border: 0;
+  border-radius: 0;
+
+  background: rgba(255, 255, 255, 0.45);
+
+  transition: background 0.4s ease;
+}
+
+/* ACTIVE INDICATOR */
+
+.hero .hero-slider-controls button.hero-dot.is-active::before {
+  background: #ffffff;
+}
+
+/* HOVER */
+
+.hero .hero-slider-controls button.hero-dot:hover::before {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.hero .hero-slider-controls button.hero-dot.is-active:hover::before {
+  background: #ffffff;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.hero .hero-slider-controls button.hero-dot:focus-visible {
+  outline: 1px solid #ffffff;
+  outline-offset: 3px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .hero-slider-controls {
+    bottom: 24px;
+    gap: 6px;
+  }
+
+  .hero .hero-slider-controls button.hero-dot,
+  .hero .hero-slider-controls button.hero-dot::before {
+    width: 28px;
+  }
+
+  .hero-image.hero-slider img.hero-slide {
+    object-position: center center;
+  }
+
+  .hero-image.hero-slider::after {
+    background: linear-gradient(
+      90deg,
+      rgba(38, 31, 23, 0.65) 0%,
+      rgba(38, 31, 23, 0.35) 60%,
+      rgba(38, 31, 23, 0.15) 100%
+    );
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .hero-image.hero-slider img.hero-slide {
+    transition: none;
+  }
+
+  .hero .hero-slider-controls button.hero-dot::before {
+    transition: none;
+  }
+}/* =========================================
+   KASODI — RESPONSIVE HERO PICTURES
+========================================= */
+
+.hero-image.hero-slider picture {
+  display: contents;
+}

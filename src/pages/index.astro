@@ -128,11 +128,66 @@ import Header from "../components/Header.astro";
 
   </div>
 
- <div class="hero-image">
-    <img
-        src="/images/kasodi-hero.webp"
-        alt="KASODI curated home collection"
+ <div class="hero-image hero-slider">
+
+  <picture>
+    <source
+      media="(max-width: 600px)"
+      srcset="/images/hero-terrace-mobile.webp"
     />
+    <img
+      class="hero-slide is-active"
+      src="/images/kasodi-hero.webp"
+      alt="Mediterranean table setting with elegant green glassware"
+      fetchpriority="high"
+    />
+  </picture>
+
+  <picture>
+    <source
+      media="(max-width: 600px)"
+      srcset="/images/hero-bedroom-mobile.webp"
+    />
+    <img
+      class="hero-slide"
+      src="/images/hero-bedroom.webp"
+      alt="Elegant bedroom with natural textures"
+      decoding="async"
+    />
+  </picture>
+
+  <picture>
+    <source
+      media="(max-width: 600px)"
+      srcset="/images/hero-kitchen-mobile.webp"
+    />
+    <img
+      class="hero-slide"
+      src="/images/hero-kitchen.webp"
+      alt="Beautifully styled Mediterranean kitchen"
+      decoding="async"
+    />
+  </picture>
+
+</div>
+
+<div class="hero-slider-controls">
+
+  <button class="hero-dot is-active"
+    type="button"
+    aria-label="Show first interior"
+    aria-pressed="true"></button>
+
+  <button class="hero-dot"
+    type="button"
+    aria-label="Show bedroom"
+    aria-pressed="false"></button>
+
+  <button class="hero-dot"
+    type="button"
+    aria-label="Show kitchen"
+    aria-pressed="false"></button>
+
 </div>
 </section>
 <section class="categories" id="collections">
@@ -485,5 +540,60 @@ import Header from "../components/Header.astro";
 </section>
 
 <Footer />
+
+<script>
+  const slides = document.querySelectorAll(".hero-slide");
+  const dots = document.querySelectorAll(".hero-dot");
+
+  let currentSlide = 0;
+  let timer: ReturnType<typeof setInterval> | undefined;
+
+  const reducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  );
+
+  function showSlide(index: number) {
+    slides.forEach((slide, i) => {
+      slide.classList.toggle("is-active", i === index);
+    });
+
+    dots.forEach((dot, i) => {
+      dot.classList.toggle("is-active", i === index);
+      dot.setAttribute("aria-pressed", String(i === index));
+    });
+
+    currentSlide = index;
+  }
+
+  function stopSlider() {
+    clearInterval(timer);
+  }
+
+  function startSlider() {
+    stopSlider();
+
+    if (!reducedMotion.matches && slides.length > 1) {
+      timer = setInterval(() => {
+        showSlide((currentSlide + 1) % slides.length);
+      }, 6000);
+    }
+  }
+
+  dots.forEach((dot, index) => {
+    dot.addEventListener("click", () => {
+      stopSlider();
+      showSlide(index);
+    });
+  });
+
+  reducedMotion.addEventListener("change", () => {
+    if (reducedMotion.matches) {
+      stopSlider();
+    }
+  });
+
+  startSlider();
+</script>
+
 </body>
 </html>
