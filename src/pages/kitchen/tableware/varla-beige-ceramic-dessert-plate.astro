@@ -1,0 +1,359 @@
+
+---
+import '../../../styles/global.css';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+
+const productName = 'Varla Beige Ceramic Dessert Plate';
+
+const productImage =
+  '/images/tableware/kave-home-varla-beige-ceramic-dessert-plate.avif';
+
+const affiliateUrl =
+  'https://kavehome.com/es/en/p/beige-varla-ceramic-dessert-plate?utm_affcid=11111111&utm_medium=affiliate&utm_source=kasodi&utm_affaid=kasodi&utm_affcid=11111111';
+
+const canonicalUrl =
+  'https://kasodi.com/kitchen/tableware/varla-beige-ceramic-dessert-plate/';
+
+const description =
+  'Discover the Varla beige ceramic dessert plate by Kave Home. Made in Portugal with delicate embossed details and a timeless romantic design, selected by KASODI.';
+
+const relatedProducts = [
+  {
+    name: 'Varla Small Beige Ceramic Bowl',
+    brand: 'Kave Home',
+    category: 'Bowls',
+    image: '/images/tableware/kave-home-varla-small-beige-ceramic-bowl.avif',
+    href: '/kitchen/tableware/varla-small-beige-ceramic-bowl/',
+  },
+  {
+    name: 'Varla Beige Ceramic Serving Tray',
+    brand: 'Kave Home',
+    category: 'Serveware',
+    image: '/images/tableware/kave-home-varla-beige-ceramic-tray.avif',
+    href: '/kitchen/tableware/varla-beige-ceramic-tray/',
+  },
+  {
+    name: 'Lerava Burgundy Cotton Placemats',
+    brand: 'Kave Home',
+    category: 'Table Linen',
+    image: '/images/tableware/kave-home-lerava-burgundy-cotton-placemats.avif',
+    href: '/kitchen/tableware/lerava-burgundy-cotton-placemats/',
+  },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>{productName} | KASODI</title>
+
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={`${productName} | KASODI`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={`https://kasodi.com${productImage}`} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={`${productName} | KASODI`} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={`https://kasodi.com${productImage}`} />
+  </head>
+
+  <body>
+    <Header />
+
+    <main class="product-detail-page">
+
+      <!-- BREADCRUMBS -->
+
+      <div class="product-breadcrumb">
+        <a href="/">Home</a>
+        <span>&middot;</span>
+        <a href="/kitchen">Kitchen</a>
+        <span>&middot;</span>
+        <a href="/kitchen/tableware">Tableware</a>
+        <span>&middot;</span>
+        <span>{productName}</span>
+      </div>
+
+      <!-- PRODUCT HERO -->
+
+      <section class="product-detail-hero selua-cutlery-hero">
+
+        <figure class="product-detail-image product-photo-with-credit">
+          <img
+            src={productImage}
+            alt="Varla beige ceramic dessert plate with delicate embossed details on burgundy table linen by Kave Home"
+            fetchpriority="high"
+          />
+          <figcaption class="product-photo-credit">
+            Image: Kave Home
+          </figcaption>
+        </figure>
+
+        <div class="product-detail-content">
+
+          <span class="product-detail-eyebrow">
+            KASODI EDIT · PLATES
+          </span>
+
+          <h1>{productName}</h1>
+
+          <p class="product-detail-brand">
+            Kave Home
+          </p>
+
+          <p class="product-detail-intro">
+            A beautifully considered table begins with the smallest
+            details. With its softly sculpted edge, delicate embossed
+            motifs and warm beige tones, the Varla dessert plate
+            evokes the timeless charm of traditional European
+            ceramics. Made in Portugal, it brings a subtle romantic
+            character to everyday rituals, from afternoon coffee
+            to intimate dinners.
+          </p>
+
+          <div class="product-detail-divider"></div>
+
+          <div class="product-detail-meta">
+
+            <div>
+              <span>Material</span>
+              <p>100% Ceramic</p>
+            </div>
+
+            <div>
+              <span>Colour</span>
+              <p>Soft Beige</p>
+            </div>
+
+            <div>
+              <span>Diameter</span>
+              <p>17 cm</p>
+            </div>
+
+            <div>
+              <span>Height</span>
+              <p>1.7 cm</p>
+            </div>
+
+            <div>
+              <span>Detail</span>
+              <p>Decorative Relief</p>
+            </div>
+
+            <div>
+              <span>Origin</span>
+              <p>Made in Portugal</p>
+            </div>
+
+            <div>
+              <span>Care</span>
+              <p>Dishwasher Safe</p>
+            </div>
+
+            <div>
+              <span>Collection</span>
+              <p>Varla</p>
+            </div>
+
+          </div>
+
+          <div class="affiliate-action">
+
+            <a
+              href={affiliateUrl}
+              class="product-shop-button"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              Find It Here →
+            </a>
+
+            <p class="affiliate-note">
+              Affiliate link · KASODI may earn a commission at no extra cost to you.
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- WHY WE LOVE IT -->
+
+      <section class="why-we-love">
+
+        <div class="why-we-love-label">
+          KASODI NOTE
+        </div>
+
+        <div class="why-we-love-content">
+
+          <h2>Why we love it</h2>
+
+          <p>
+            There is something quietly elegant about tableware
+            that feels both familiar and timeless. Varla captures
+            this balance through its delicate relief, gently
+            irregular edge and understated beige palette.
+          </p>
+
+          <p>
+            Its compact size makes it a beautiful choice for
+            pastries, small desserts or a slice of homemade cake.
+            Paired with natural textiles and warm metallic accents,
+            it transforms even the simplest table setting into
+            something more thoughtful and inviting.
+          </p>
+
+        </div>
+
+      </section>
+
+      <!-- CARE -->
+
+      <section class="product-care">
+
+        <h2>Care &amp; everyday use</h2>
+
+        <p>
+          Crafted from ceramic in Portugal, the Varla dessert
+          plate combines decorative character with everyday
+          practicality.
+        </p>
+
+        <p>
+          Suitable for hand washing or cleaning in the dishwasher.
+          Handle with care, as ceramic is naturally fragile,
+          and avoid impacts against hard surfaces.
+        </p>
+
+      </section>
+
+      <!-- STYLE IT WITH -->
+
+      <section class="styling-ideas">
+
+        <div class="styling-heading">
+          <span>KASODI STYLING</span>
+          <h2>Style it with</h2>
+        </div>
+
+        <div class="styling-grid">
+
+          <div class="styling-card">
+            <span>01</span>
+            <h3>A coordinated ceramic collection</h3>
+            <p>
+              Pair with the matching Varla bowl and serving tray
+              for a harmonious table setting with softly
+              sculpted details and warm neutral tones.
+            </p>
+          </div>
+
+          <div class="styling-card">
+            <span>02</span>
+            <h3>Deep burgundy textiles</h3>
+            <p>
+              Layer over burgundy cotton placemats to highlight
+              the delicate ceramic relief and create a rich,
+              intimate contrast.
+            </p>
+          </div>
+
+          <div class="styling-card">
+            <span>03</span>
+            <h3>Warm golden accents</h3>
+            <p>
+              Introduce gold-toned cutlery, simple glassware
+              and soft candlelight for a quietly romantic
+              dining atmosphere.
+            </p>
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- CONTINUE EXPLORING -->
+
+      <section class="continue-exploring">
+
+        <div class="continue-exploring-heading">
+          <span>THE KASODI EDIT</span>
+          <h2>Continue Exploring</h2>
+        </div>
+
+        <div class="continue-exploring-grid">
+
+          {relatedProducts.map((product) => (
+            <a class="continue-card" href={product.href}>
+
+              <div class="continue-card-image product-photo-with-credit">
+                <img
+                  src={product.image}
+                  alt={product.name}
+                  loading="lazy"
+                  decoding="async"
+                />
+
+                <span class="product-photo-credit">
+                  Image: Kave Home
+                </span>
+              </div>
+
+              <div class="continue-card-info">
+                <span>{product.category}</span>
+                <h3>{product.name}</h3>
+                <p>{product.brand}</p>
+                <u>Discover →</u>
+              </div>
+
+            </a>
+          ))}
+
+        </div>
+
+      </section>
+
+      <!-- FINAL CTA -->
+
+      <section class="product-final-cta">
+
+        <span>KASODI · CURATED LIVING</span>
+
+        <h2>Beauty in the smallest details.</h2>
+
+        <p>
+          Thoughtfully chosen pieces that bring warmth,
+          character and quiet elegance to everyday living.
+        </p>
+
+        <a
+          href={affiliateUrl}
+          class="product-shop-button"
+          target="_blank"
+          rel="sponsored noopener noreferrer"
+        >
+          Find It Here →
+        </a>
+
+        <p class="affiliate-note">
+          Affiliate link · KASODI may earn a commission at no extra cost to you.
+        </p>
+
+      </section>
+
+    </main>
+
+    <Footer />
+  </body>
+</html>

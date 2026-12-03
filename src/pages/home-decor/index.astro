@@ -5,6 +5,22 @@ import Footer from '../../components/Footer.astro';
 
 const products = [
   {
+    name: 'Bria Gold LED Christmas Wreath',
+    brand: 'Kave Home',
+    category: 'Seasonal Decor',
+    image: '/images/home-decor/kave-home-bria-gold-led-christmas-wreath.avif',
+    href: '/home-decor/bria-gold-led-christmas-wreath/',
+    imageCredit: 'Kave Home',
+  },
+ {
+  name: 'Irlo White Recycled Glass Christmas Baubles',
+  brand: 'Kave Home',
+  category: 'Seasonal Decor',
+  image: '/images/home-decor/kave-home-irlo-white-glass-christmas-baubles.avif',
+  href: '/home-decor/irlo-white-glass-christmas-baubles/',
+  imageCredit: 'Kave Home',
+},
+  {
     name: 'Botanical Vintage Pitcher',
     brand: 'Ethereal Eves',
     category: 'Decor',
@@ -182,7 +198,15 @@ const products = [
         <div class="product-grid">
           {products.map((product) => (
             <a class="product" href={product.href}>
-              <img src={product.image} alt={product.name} />
+              <div class="product-image-wrap">
+  <img src={product.image} alt={product.name} />
+
+  {product.imageCredit && (
+    <small class="product-image-credit">
+      Image: {product.imageCredit}
+    </small>
+  )}
+</div>
 
               <span>{product.category}</span>
 

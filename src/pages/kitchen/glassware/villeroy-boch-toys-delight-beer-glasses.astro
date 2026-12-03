@@ -1,0 +1,407 @@
+
+---
+import '../../../styles/global.css';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+
+const productName = 'Toy’s Delight Beer Glasses';
+
+const productImage =
+  '/images/kitchen/glassware/villeroy-boch-toys-delight-beer-glasses.webp';
+
+const affiliateUrl =
+  'https://link.amazon/B0eIAUm9E';
+
+const canonicalUrl =
+  'https://kasodi.com/kitchen/glassware/villeroy-boch-toys-delight-beer-glasses/';
+
+const description =
+  'Discover Villeroy & Boch Toy’s Delight beer glasses, a set of two crystal glasses with nostalgic Christmas motifs. Selected by KASODI for elegant festive table settings and seasonal celebrations.';
+
+const relatedProducts = [
+  {
+    name: 'Joeyan Gold Rim Wine Glasses',
+    brand: 'Joeyan',
+    category: 'Glassware',
+    image: '/images/kitchen/glassware/joeyan-gold-rim-wine-glasses.webp',
+    href: '/kitchen/glassware/joeyan-gold-rim-wine-glasses/',
+    credit: 'AI-generated visual · KASODI',
+  },
+  {
+    name: 'Oreti Embroidered Cotton & Linen Tablecloth',
+    brand: 'Kave Home',
+    category: 'Table Linen',
+    image: '/images/tableware/kave-home-oreti-embroidered-cotton-linen-tablecloth.avif',
+    href: '/kitchen/tableware/oreti-embroidered-cotton-linen-tablecloth/',
+    credit: 'Image: Kave Home',
+  },
+  {
+    name: 'Varla Beige Ceramic Dessert Plate',
+    brand: 'Kave Home',
+    category: 'Plates',
+    image: '/images/tableware/kave-home-varla-beige-ceramic-dessert-plate.avif',
+    href: '/kitchen/tableware/varla-beige-ceramic-dessert-plate/',
+    credit: 'Image: Kave Home',
+  },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>{productName} – Villeroy &amp; Boch | KASODI</title>
+
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+
+    <link
+      rel="icon"
+      type="image/png"
+      href="/images/kasodi-favicon.png?v=2"
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={`${productName} – Villeroy & Boch | KASODI`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={`https://kasodi.com${productImage}`} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={`${productName} – Villeroy & Boch | KASODI`} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={`https://kasodi.com${productImage}`} />
+  </head>
+
+  <body>
+    <Header />
+
+    <main class="product-detail-page">
+
+      <!-- BREADCRUMBS -->
+
+      <div class="product-breadcrumb">
+        <a href="/">Home</a>
+        <span>&middot;</span>
+        <a href="/kitchen">Kitchen</a>
+        <span>&middot;</span>
+        <a href="/kitchen/glassware">Glassware</a>
+        <span>&middot;</span>
+        <span>{productName}</span>
+      </div>
+
+      <!-- PRODUCT HERO -->
+
+      <section class="product-detail-hero selua-cutlery-hero">
+
+        <figure class="product-detail-image product-photo-with-credit">
+
+          <img
+            src={productImage}
+            alt="Two Villeroy and Boch Toy's Delight crystal beer glasses with Christmas motifs on a festive linen-covered table with poinsettia and candlelight"
+            fetchpriority="high"
+          />
+
+          <figcaption class="product-photo-credit">
+            AI-generated visual · KASODI
+          </figcaption>
+
+        </figure>
+
+        <div class="product-detail-content">
+
+          <span class="product-detail-eyebrow">
+            KASODI EDIT · FESTIVE GLASSWARE
+          </span>
+
+          <h1>{productName}</h1>
+
+          <p class="product-detail-brand">
+            Villeroy &amp; Boch
+          </p>
+
+          <p class="product-detail-intro">
+            Nostalgic Christmas illustrations, beautifully
+            clear crystal glass and a classic tulip-shaped
+            silhouette bring a sense of tradition to the
+            festive table. Part of the beloved Toy’s Delight
+            collection by Villeroy &amp; Boch, these beer
+            glasses celebrate the charm of Christmas through
+            delicate decorative details. A thoughtful choice
+            for seasonal gatherings, festive drinks and
+            moments shared with family and friends.
+          </p>
+
+          <div class="product-detail-divider"></div>
+
+          <div class="product-detail-meta">
+
+            <div>
+              <span>Material</span>
+              <p>Crystal Glass</p>
+            </div>
+
+            <div>
+              <span>Colour</span>
+              <p>Clear</p>
+            </div>
+
+            <div>
+              <span>Capacity</span>
+              <p>360 ml</p>
+            </div>
+
+            <div>
+              <span>Height</span>
+              <p>17.5 cm</p>
+            </div>
+
+            <div>
+              <span>Collection</span>
+              <p>Toy’s Delight</p>
+            </div>
+
+            <div>
+              <span>Set</span>
+              <p>2 Beer Glasses</p>
+            </div>
+
+            <div>
+              <span>Care</span>
+              <p>Dishwasher Safe</p>
+            </div>
+
+            <div>
+              <span>Origin</span>
+              <p>Made in Slovakia</p>
+            </div>
+
+          </div>
+
+          <div class="affiliate-action">
+
+            <a
+              href={affiliateUrl}
+              class="product-shop-button"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              Find It Here →
+            </a>
+
+            <p class="affiliate-note">
+              Affiliate link · KASODI may earn a commission at no extra cost to you.
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- WHY WE LOVE IT -->
+
+      <section class="why-we-love">
+
+        <div class="why-we-love-label">
+          KASODI NOTE
+        </div>
+
+        <div class="why-we-love-content">
+
+          <h2>Why we love it</h2>
+
+          <p>
+            Some pieces bring more than beauty to a table.
+            They evoke memories, traditions and the familiar
+            warmth of a season we look forward to every year.
+            The nostalgic Christmas illustrations of Toy’s
+            Delight capture that feeling through beautifully
+            detailed glassware.
+          </p>
+
+          <p>
+            We especially love the balance between playful
+            festive decoration and the elegant simplicity
+            of clear crystal glass. The delicate motifs
+            complement traditional Christmas tableware,
+            natural linen and warm candlelight without
+            overwhelming the setting.
+          </p>
+
+          <p>
+            These are the kinds of pieces that can become
+            part of a cherished seasonal tradition, brought
+            out year after year to celebrate the little
+            rituals that make Christmas feel special.
+          </p>
+
+        </div>
+
+      </section>
+
+      <!-- CARE -->
+
+      <section class="product-care">
+
+        <h2>Care for your festive favourites</h2>
+
+        <p>
+          According to the product listing, these crystal
+          glasses are dishwasher safe, making them a practical
+          choice for festive gatherings. Follow the
+          manufacturer's care instructions and leave sufficient
+          space between glasses when placing them in the
+          dishwasher.
+        </p>
+
+        <p>
+          For gentle hand washing, use lukewarm water and
+          mild washing-up liquid. Dry with a soft, lint-free
+          cloth to preserve their clarity. Avoid abrasive
+          cleaning products, sudden changes in temperature
+          and microwave use.
+        </p>
+
+      </section>
+
+      <!-- STYLE IT WITH -->
+
+      <section class="styling-ideas">
+
+        <div class="styling-heading">
+          <span>KASODI STYLING</span>
+          <h2>Style it with</h2>
+        </div>
+
+        <div class="styling-grid">
+
+          <div class="styling-card">
+
+            <span>01</span>
+
+            <h3>Traditional Christmas accents</h3>
+
+            <p>
+              Complement the nostalgic glass illustrations
+              with deep red ribbons, natural evergreen
+              branches and seasonal ceramic decorations
+              for a timeless Christmas table.
+            </p>
+
+          </div>
+
+          <div class="styling-card">
+
+            <span>02</span>
+
+            <h3>Natural embroidered linen</h3>
+
+            <p>
+              Soft ivory and warm beige textiles provide
+              a beautifully understated foundation.
+              Delicate embroidery introduces texture
+              while allowing the festive glassware
+              to remain the focus.
+            </p>
+
+          </div>
+
+          <div class="styling-card">
+
+            <span>03</span>
+
+            <h3>Golden details and candlelight</h3>
+
+            <p>
+              Introduce subtle golden accents, elegant
+              stemware and softly glowing candles to
+              create a welcoming atmosphere that feels
+              both nostalgic and refined.
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- CONTINUE EXPLORING -->
+
+      <section class="continue-exploring">
+
+        <div class="continue-exploring-heading">
+          <span>THE KASODI EDIT</span>
+          <h2>Continue Exploring</h2>
+        </div>
+
+        <div class="continue-exploring-grid">
+
+          {relatedProducts.map((product) => (
+            <a class="continue-card" href={product.href}>
+
+              <div class="continue-card-image product-photo-with-credit">
+
+                <img
+                  src={product.image}
+                  alt={product.name}
+                  loading="lazy"
+                  decoding="async"
+                />
+
+                <span class="product-photo-credit">
+                  {product.credit}
+                </span>
+
+              </div>
+
+              <div class="continue-card-info">
+                <span>{product.category}</span>
+                <h3>{product.name}</h3>
+                <p>{product.brand}</p>
+                <u>Discover →</u>
+              </div>
+
+            </a>
+          ))}
+
+        </div>
+
+      </section>
+
+      <!-- FINAL CTA -->
+
+      <section class="product-final-cta">
+
+        <span>KASODI · CURATED LIVING</span>
+
+        <h2>Bring a little Christmas magic to the table.</h2>
+
+        <p>
+          Thoughtfully chosen glassware that celebrates
+          cherished traditions, festive gatherings and
+          the beauty of being together.
+        </p>
+
+        <a
+          href={affiliateUrl}
+          class="product-shop-button"
+          target="_blank"
+          rel="sponsored noopener noreferrer"
+        >
+          Find It Here →
+        </a>
+
+        <p class="affiliate-note">
+          Affiliate link · KASODI may earn a commission at no extra cost to you.
+        </p>
+
+      </section>
+
+    </main>
+
+    <Footer />
+  </body>
+</html>

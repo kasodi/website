@@ -1,0 +1,405 @@
+
+---
+import '../../../styles/global.css';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+
+const productName = 'Laudon Red Whisky Tumbler';
+
+const productImage =
+  '/images/kitchen/glassware/riedel-laudon-red-whisky-tumbler.webp';
+
+const affiliateUrl =
+  'https://link.amazon/B0f6cHY8V';
+
+const canonicalUrl =
+  'https://kasodi.com/kitchen/glassware/riedel-laudon-red-whisky-tumbler/';
+
+const description =
+  'Discover the Riedel Laudon Red Whisky Tumbler, featuring rich ruby-red crystal and intricate geometric detailing. Selected by KASODI for refined home bars, elegant table settings and everyday rituals.';
+
+const relatedProducts = [
+  {
+    name: 'Grand Royal Water Glasses',
+    brand: 'Villeroy & Boch',
+    category: 'Glassware',
+    image: '/images/kitchen/glassware/villeroy-boch-grand-royal-water-glasses-card.webp',
+    href: '/kitchen/glassware/villeroy-boch-grand-royal-water-glasses/',
+    credit: 'AI-generated visual · KASODI',
+  },
+  {
+    name: 'NewMoon Red Wine Glasses',
+    brand: 'Villeroy & Boch',
+    category: 'Glassware',
+    image: '/images/kitchen/glassware/villeroy-boch-newmoon-red-wine-glasses.webp',
+    href: '/kitchen/glassware/villeroy-boch-newmoon-red-wine-glasses/',
+    credit: 'AI-generated visual · KASODI',
+  },
+  {
+    name: 'Talora Carved Glass Decanter',
+    brand: 'Kave Home',
+    category: 'Glassware',
+    image: '/images/kitchen/glassware/kave-home-talora-carved-glass-decanter-landscape.webp',
+    href: '/kitchen/glassware/talora-carved-glass-decanter/',
+    credit: 'AI-generated visual · KASODI',
+  },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>{productName} – Riedel | KASODI</title>
+
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+
+    <link
+      rel="icon"
+      type="image/png"
+      href="/images/kasodi-favicon.png?v=2"
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={`${productName} – Riedel | KASODI`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={`https://kasodi.com${productImage}`} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={`${productName} – Riedel | KASODI`} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={`https://kasodi.com${productImage}`} />
+  </head>
+
+  <body>
+    <Header />
+
+    <main class="product-detail-page">
+
+      <!-- BREADCRUMBS -->
+
+      <div class="product-breadcrumb">
+        <a href="/">Home</a>
+        <span>&middot;</span>
+        <a href="/kitchen">Kitchen</a>
+        <span>&middot;</span>
+        <a href="/kitchen/glassware">Glassware</a>
+        <span>&middot;</span>
+        <span>{productName}</span>
+      </div>
+
+      <!-- PRODUCT HERO -->
+
+      <section class="product-detail-hero selua-cutlery-hero">
+
+        <figure class="product-detail-image product-photo-with-credit">
+
+          <img
+            src={productImage}
+            alt="AI-generated editorial illustration of the Riedel Laudon ruby-red whisky tumbler with intricate geometric crystal detailing in an elegant interior setting"
+            fetchpriority="high"
+          />
+
+          <figcaption class="product-photo-credit">
+            AI-generated visual · KASODI
+          </figcaption>
+
+        </figure>
+
+        <div class="product-detail-content">
+
+          <span class="product-detail-eyebrow">
+            KASODI EDIT · STATEMENT GLASSWARE
+          </span>
+
+          <h1>{productName}</h1>
+
+          <p class="product-detail-brand">
+            Riedel
+          </p>
+
+          <p class="product-detail-intro">
+            Rich ruby-red crystal meets intricate geometric
+            detailing in the Laudon collection by Riedel.
+            A classic tumbler silhouette, substantial base
+            and beautifully faceted surface create a striking
+            balance between traditional elegance and expressive
+            contemporary style. Designed for whisky, cocktails
+            and refreshing non-alcoholic drinks, this distinctive
+            glass brings colour, depth and character to everyday
+            rituals and thoughtfully curated home bars.
+          </p>
+
+          <div class="product-detail-divider"></div>
+
+          <div class="product-detail-meta">
+
+            <div>
+              <span>Material</span>
+              <p>Crystal Glass</p>
+            </div>
+
+            <div>
+              <span>Colour</span>
+              <p>Ruby Red</p>
+            </div>
+
+            <div>
+              <span>Collection</span>
+              <p>Laudon</p>
+            </div>
+
+            <div>
+              <span>Capacity</span>
+              <p>Approx. 285 ml</p>
+            </div>
+
+            <div>
+              <span>Dimensions</span>
+              <p>8.2 × 8.2 × 10.2 cm</p>
+            </div>
+
+            <div>
+              <span>Care</span>
+              <p>Dishwasher Safe</p>
+            </div>
+
+            <div>
+              <span>Type</span>
+              <p>Whisky &amp; Cocktail Tumbler</p>
+            </div>
+
+            <div>
+              <span>Quantity</span>
+              <p>1 Glass</p>
+            </div>
+
+          </div>
+
+          <div class="affiliate-action">
+
+            <a
+              href={affiliateUrl}
+              class="product-shop-button"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              Find It Here →
+            </a>
+
+            <p class="affiliate-note">
+              Affiliate link · KASODI may earn a commission at no extra cost to you.
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- WHY WE LOVE IT -->
+
+      <section class="why-we-love">
+
+        <div class="why-we-love-label">
+          KASODI NOTE
+        </div>
+
+        <div class="why-we-love-content">
+
+          <h2>Why we love it</h2>
+
+          <p>
+            A considered interior does not need to be entirely
+            neutral. Sometimes, a single piece of richly coloured
+            glassware is enough to introduce warmth, personality
+            and a sense of individuality.
+          </p>
+
+          <p>
+            What makes the Laudon tumbler particularly distinctive
+            is the contrast between its deep ruby-red colour
+            and the clear geometric facets. As light passes
+            through the glass, the decorative pattern creates
+            an interplay of colour, reflections and texture.
+          </p>
+
+          <p>
+            We love its versatility beyond the traditional
+            whisky glass. Whether used for an evening cocktail,
+            sparkling water or a refreshing fruit-based drink,
+            it transforms a simple everyday moment into
+            something a little more considered.
+          </p>
+
+        </div>
+
+      </section>
+
+      <!-- CARE -->
+
+      <section class="product-care">
+
+        <h2>Care for your crystal glassware</h2>
+
+        <p>
+          According to the product listing, the Riedel Laudon
+          tumbler is dishwasher safe. Always follow the
+          manufacturer's care instructions and ensure sufficient
+          space between glassware during washing.
+        </p>
+
+        <p>
+          For gentle hand washing, use lukewarm water and
+          mild washing-up liquid. Dry carefully with a soft,
+          lint-free cloth to maintain the glass's clarity
+          and shine. Avoid abrasive cleaning products and
+          sudden temperature changes.
+        </p>
+
+      </section>
+
+      <!-- STYLE IT WITH -->
+
+      <section class="styling-ideas">
+
+        <div class="styling-heading">
+          <span>KASODI STYLING</span>
+          <h2>Style it with</h2>
+        </div>
+
+        <div class="styling-grid">
+
+          <div class="styling-card">
+
+            <span>01</span>
+
+            <h3>Natural wood and warm neutrals</h3>
+
+            <p>
+              Pair the rich ruby-red glass with walnut,
+              warm oak, natural linen and soft beige tones.
+              These understated materials create a balanced
+              backdrop that allows the colour and geometric
+              detailing to stand out.
+            </p>
+
+          </div>
+
+          <div class="styling-card">
+
+            <span>02</span>
+
+            <h3>Clear crystal and sculptural decanters</h3>
+
+            <p>
+              Combine coloured glassware with a clear
+              glass decanter or other timeless crystal pieces.
+              The contrast between transparent and richly
+              coloured glass creates depth and visual interest
+              in a thoughtfully arranged home bar.
+            </p>
+
+          </div>
+
+          <div class="styling-card">
+
+            <span>03</span>
+
+            <h3>Soft lighting and subtle metallic accents</h3>
+
+            <p>
+              Introduce warm lighting, brushed brass
+              or antique gold accents to complement the
+              ruby-red tones. A softly illuminated setting
+              highlights the intricate facets and creates
+              an intimate atmosphere throughout the year.
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- CONTINUE EXPLORING -->
+
+      <section class="continue-exploring">
+
+        <div class="continue-exploring-heading">
+          <span>THE KASODI EDIT</span>
+          <h2>Continue Exploring</h2>
+        </div>
+
+        <div class="continue-exploring-grid">
+
+          {relatedProducts.map((product) => (
+            <a class="continue-card" href={product.href}>
+
+              <div class="continue-card-image product-photo-with-credit">
+
+                <img
+                  src={product.image}
+                  alt={product.name}
+                  loading="lazy"
+                  decoding="async"
+                />
+
+                <span class="product-photo-credit">
+                  {product.credit}
+                </span>
+
+              </div>
+
+              <div class="continue-card-info">
+                <span>{product.category}</span>
+                <h3>{product.name}</h3>
+                <p>{product.brand}</p>
+                <u>Discover →</u>
+              </div>
+
+            </a>
+          ))}
+
+        </div>
+
+      </section>
+
+      <!-- FINAL CTA -->
+
+      <section class="product-final-cta">
+
+        <span>KASODI · CURATED LIVING</span>
+
+        <h2>A little colour. A lasting impression.</h2>
+
+        <p>
+          Distinctive crystal glassware that brings warmth,
+          character and timeless sophistication to everyday
+          moments and beautifully considered interiors.
+        </p>
+
+        <a
+          href={affiliateUrl}
+          class="product-shop-button"
+          target="_blank"
+          rel="sponsored noopener noreferrer"
+        >
+          Find It Here →
+        </a>
+
+        <p class="affiliate-note">
+          Affiliate link · KASODI may earn a commission at no extra cost to you.
+        </p>
+
+      </section>
+
+    </main>
+
+    <Footer />
+  </body>
+</html>

@@ -1,0 +1,358 @@
+---
+import '../../../styles/global.css';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+
+const productName = 'Varla Small Beige Ceramic Bowl';
+
+const productImage =
+  '/images/tableware/kave-home-varla-small-beige-ceramic-bowl.avif';
+
+const affiliateUrl =
+  'https://kavehome.com/es/en/p/varla-small-beige-ceramic-bowl-r00850kk05?utm_affcid=11111111&utm_medium=affiliate&utm_source=kasodi&utm_affaid=kasodi&utm_affcid=11111111';
+
+const canonicalUrl =
+  'https://kasodi.com/kitchen/tableware/varla-small-beige-ceramic-bowl/';
+
+const description =
+  'Discover the Varla small beige ceramic bowl by Kave Home. Made in Portugal with delicate decorative relief and a reactive glaze, selected by KASODI.';
+
+const relatedProducts = [
+  {
+    name: 'Varla Beige Ceramic Serving Tray',
+    brand: 'Kave Home',
+    category: 'Serveware',
+    image: '/images/tableware/kave-home-varla-beige-ceramic-tray.avif',
+    href: '/kitchen/tableware/varla-beige-ceramic-tray/',
+  },
+  {
+    name: 'Lerava Burgundy Cotton Placemats',
+    brand: 'Kave Home',
+    category: 'Table Linen',
+    image: '/images/tableware/kave-home-lerava-burgundy-cotton-placemats.avif',
+    href: '/kitchen/tableware/lerava-burgundy-cotton-placemats/',
+  },
+  {
+    name: 'Selua Gold Stainless Steel Cutlery Set',
+    brand: 'Kave Home',
+    category: 'Cutlery',
+    image: '/images/kitchen/kave-home-selua-gold-stainless-steel-cutlery-set.avif',
+    href: '/kitchen/selua-gold-stainless-steel-cutlery-set/',
+  },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>{productName} | KASODI</title>
+
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={`${productName} | KASODI`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={`https://kasodi.com${productImage}`} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={`${productName} | KASODI`} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={`https://kasodi.com${productImage}`} />
+  </head>
+
+  <body>
+    <Header />
+
+    <main class="product-detail-page">
+
+     <!-- BREADCRUMBS -->
+<div class="product-breadcrumb">
+  <a href="/">Home</a>
+  <span>&middot;</span>
+  <a href="/kitchen">Kitchen</a>
+  <span>&middot;</span>
+  <a href="/kitchen/tableware">Tableware</a>
+  <span>&middot;</span>
+  <span>{productName}</span>
+</div>
+
+      <!-- PRODUCT HERO -->
+
+      <section class="product-detail-hero selua-cutlery-hero">
+
+        <figure class="product-detail-image product-photo-with-credit">
+          <img
+            src={productImage}
+            alt="Varla small beige ceramic bowl with decorative relief on burgundy table linen by Kave Home"
+            fetchpriority="high"
+          />
+          <figcaption class="product-photo-credit">
+            Image: Kave Home
+          </figcaption>
+        </figure>
+
+        <div class="product-detail-content">
+
+          <span class="product-detail-eyebrow">
+            KASODI EDIT · BOWLS
+          </span>
+
+          <h1>{productName}</h1>
+
+          <p class="product-detail-brand">
+            Kave Home
+          </p>
+
+          <p class="product-detail-intro">
+            Small objects often bring the most intimate character to a
+            table. With its softly scalloped rim, delicate decorative
+            relief and luminous beige glaze, Varla recalls the quiet
+            romance of traditional European ceramics. Made in Portugal,
+            each bowl reveals subtle variations in its reactive finish,
+            offering a gentle balance between everyday simplicity and
+            timeless elegance.
+          </p>
+
+          <div class="product-detail-divider"></div>
+
+          <div class="product-detail-meta">
+
+            <div>
+              <span>Material</span>
+              <p>Ceramic</p>
+            </div>
+
+            <div>
+              <span>Colour</span>
+              <p>Soft Beige</p>
+            </div>
+
+            <div>
+              <span>Finish</span>
+              <p>Reactive Glaze</p>
+            </div>
+
+            <div>
+              <span>Detail</span>
+              <p>Decorative Relief</p>
+            </div>
+
+            <div>
+              <span>Origin</span>
+              <p>Made in Portugal</p>
+            </div>
+
+            <div>
+              <span>Weight</span>
+              <p>0.17 kg</p>
+            </div>
+
+            <div>
+              <span>Care</span>
+              <p>Dishwasher Safe</p>
+            </div>
+
+            <div>
+              <span>Collection</span>
+              <p>Varla</p>
+            </div>
+
+          </div>
+
+          <div class="affiliate-action">
+
+            <a
+              href={affiliateUrl}
+              class="product-shop-button"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              Find It Here →
+            </a>
+
+            <p class="affiliate-note">
+              Affiliate link · KASODI may earn a commission at no extra cost to you.
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- WHY WE LOVE IT -->
+
+      <section class="why-we-love">
+
+        <div class="why-we-love-label">
+          KASODI NOTE
+        </div>
+
+        <div class="why-we-love-content">
+
+          <h2>Why we love it</h2>
+
+          <p>
+            There is a particular charm in ceramics that feel as though
+            they belong to another era. Varla captures that feeling
+            through its softly sculpted rim and intricate relief,
+            bringing a romantic touch to the table without appearing
+            overly decorative.
+          </p>
+
+          <p>
+            Its warm, neutral palette makes it especially beautiful
+            alongside burgundy textiles, natural wood and brushed gold
+            cutlery. Whether used for olives, berries, small desserts
+            or something to share, this little bowl turns an ordinary
+            moment into a more considered ritual.
+          </p>
+
+        </div>
+
+      </section>
+
+      <!-- CARE -->
+
+      <section class="product-care">
+
+        <h2>Care &amp; everyday use</h2>
+
+        <p>
+          Made from ceramic with a reactive glaze, each piece may
+          display slight variations in colour and finish. These subtle
+          differences are part of its individual character.
+        </p>
+
+        <p>
+          Dishwasher safe for everyday convenience. Handle with care,
+          as ceramic is naturally fragile, and avoid impacts against
+          hard surfaces.
+        </p>
+
+      </section>
+
+      <!-- STYLE IT WITH -->
+
+      <section class="styling-ideas">
+
+        <div class="styling-heading">
+          <span>KASODI STYLING</span>
+          <h2>Style it with</h2>
+        </div>
+
+        <div class="styling-grid">
+
+          <div class="styling-card">
+            <span>01</span>
+            <h3>Layered ceramics</h3>
+            <p>
+              Pair with the matching Varla serving tray to create
+              a softly coordinated table with delicate decorative
+              details and warm ivory tones.
+            </p>
+          </div>
+
+          <div class="styling-card">
+            <span>02</span>
+            <h3>Rich natural textiles</h3>
+            <p>
+              Introduce burgundy cotton placemats for a beautiful
+              contrast between luminous ceramic and deep,
+              wine-toned fabric.
+            </p>
+          </div>
+
+          <div class="styling-card">
+            <span>03</span>
+            <h3>A touch of gold</h3>
+            <p>
+              Complete the setting with gold-toned cutlery,
+              warm candlelight and simple glassware for an
+              understated yet intimate dining atmosphere.
+            </p>
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- CONTINUE EXPLORING -->
+
+      <section class="continue-exploring">
+
+        <div class="continue-exploring-heading">
+          <span>THE KASODI EDIT</span>
+          <h2>Continue Exploring</h2>
+        </div>
+
+        <div class="continue-exploring-grid">
+
+          {relatedProducts.map((product) => (
+            <a class="continue-card" href={product.href}>
+
+              <div class="continue-card-image product-photo-with-credit">
+                <img
+                  src={product.image}
+                  alt={product.name}
+                  loading="lazy"
+                  decoding="async"
+                />
+
+                <span class="product-photo-credit">
+                  Image: Kave Home
+                </span>
+              </div>
+
+              <div class="continue-card-info">
+                <span>{product.category}</span>
+                <h3>{product.name}</h3>
+                <p>{product.brand}</p>
+                <u>Discover →</u>
+              </div>
+
+            </a>
+          ))}
+
+        </div>
+
+      </section>
+
+      <!-- FINAL CTA -->
+
+      <section class="product-final-cta">
+
+        <span>KASODI · CURATED LIVING</span>
+
+        <h2>Beauty in the smallest details.</h2>
+
+        <p>
+          Thoughtfully chosen pieces that bring warmth,
+          character and quiet elegance to everyday living.
+        </p>
+
+        <a
+          href={affiliateUrl}
+          class="product-shop-button"
+          target="_blank"
+          rel="sponsored noopener noreferrer"
+        >
+          Find It Here →
+        </a>
+
+        <p class="affiliate-note">
+          Affiliate link · KASODI may earn a commission at no extra cost to you.
+        </p>
+
+      </section>
+
+    </main>
+
+    <Footer />
+  </body>
+</html>

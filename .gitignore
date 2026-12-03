@@ -1,3 +1,4 @@
+
 # build output
 dist/
 
@@ -20,5 +21,31 @@ pnpm-debug.log*
 # macOS-specific files
 .DS_Store
 
+# Windows-specific files
+Thumbs.db
+Desktop.ini
+
 # jetbrains setting folder
 .idea/
+
+# ========================================
+# KASODI — LOCAL BACKUPS AND WORKING FILES
+# ========================================
+
+# Backup files
+*.bak
+/backup-pages/
+
+# Local archives
+/*.zip
+
+# KASODI working documents and audits
+/KASODI-*.txt
+/pages-structure.txt
+
+# Local patches
+/kasodi-mobile.patch
+
+# KASODI - ORIGINAL IMAGE FILES
+/public/images/kitchen/glassware/*.png
+/public/images/journal/quiet-luxury-natural-living/*.webp.png

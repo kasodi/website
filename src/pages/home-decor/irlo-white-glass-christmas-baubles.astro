@@ -1,0 +1,443 @@
+---
+import "../../styles/global.css";
+import Footer from "../../components/Footer.astro";
+import Header from "../../components/Header.astro";
+
+const productName = "Irlo White Recycled Glass Christmas Baubles";
+
+const productImage =
+  "/images/home-decor/kave-home-irlo-white-glass-christmas-baubles.avif";
+
+const productUrl =
+  "https://kasodi.com/home-decor/irlo-white-glass-christmas-baubles/";
+
+const affiliateUrl =
+  "https://kavehome.com/es/en/p/irlo-set-of-2-christmas-baubles-made-of-white-recycled-glass-o-13-cm?utm_affcid=11111111&utm_medium=affiliate&utm_source=kasodi&utm_affaid=kasodi&utm_affcid=11111111";
+---
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Consent Mode -->
+  <script is:inline>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag("consent", "default", {
+      ad_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied",
+      analytics_storage: "denied",
+      functionality_storage: "denied",
+      personalization_storage: "denied",
+      security_storage: "granted",
+      wait_for_update: 2000
+    });
+
+    gtag("set", "ads_data_redaction", true);
+    gtag("set", "url_passthrough", true);
+  </script>
+
+  <!-- Start cookieyes banner -->
+  <script
+    id="cookieyes"
+    type="text/javascript"
+    src="https://cdn-cookieyes.com/client_data/e9c032e34948c08e8ad6b9973971db36/script.js"
+  ></script>
+  <!-- End cookieyes banner -->
+
+  <!-- Google tag (gtag.js) -->
+  <script
+    async
+    src="https://www.googletagmanager.com/gtag/js?id=G-LT2BEMKHKC"
+  ></script>
+
+  <script is:inline>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-LT2BEMKHKC');
+  </script>
+
+  <title>Irlo White Recycled Glass Christmas Baubles | KASODI</title>
+
+  <meta
+    name="description"
+    content="Discover Irlo white recycled glass Christmas baubles by Kave Home. A set of two handcrafted ornaments selected by KASODI for their timeless festive elegance."
+  />
+
+  <link
+    rel="canonical"
+    href={productUrl}
+  />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="KASODI" />
+
+  <meta
+    property="og:title"
+    content="Irlo White Recycled Glass Christmas Baubles | KASODI"
+  />
+
+  <meta
+    property="og:description"
+    content="Handcrafted white recycled glass ornaments with delicate ribbed silhouettes and warm-toned ribbons for a timeless Christmas setting."
+  />
+
+  <meta
+    property="og:url"
+    content={productUrl}
+  />
+
+  <meta
+    property="og:image"
+    content={`https://kasodi.com${productImage}`}
+  />
+
+  <meta
+    property="og:image:alt"
+    content="Irlo white recycled glass Christmas baubles by Kave Home hanging from natural Christmas tree branches"
+  />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+
+</head>
+
+<body>
+
+  <Header />
+
+  <main class="product-detail-page">
+
+    <!-- BREADCRUMBS -->
+    <div class="product-breadcrumb">
+      <a href="/">Home</a>
+      <span>&middot;</span>
+      <a href="/home-decor">Decor</a>
+      <span>&middot;</span>
+      <span>{productName}</span>
+    </div>
+
+    <!-- PRODUCT HERO -->
+    <section class="product-detail-hero irlo-baubles-hero">
+
+      <figure class="product-detail-image product-photo-with-credit">
+
+        <img
+          src={productImage}
+          alt="Irlo white recycled glass Christmas baubles by Kave Home hanging from natural Christmas tree branches"
+          fetchpriority="high"
+        />
+
+        <figcaption class="product-photo-credit">
+          Image: Kave Home
+        </figcaption>
+
+      </figure>
+
+      <div class="product-detail-content">
+
+        <p class="product-detail-eyebrow">
+          KASODI EDIT &middot; SEASONAL DECOR
+        </p>
+
+        <h1>{productName}</h1>
+
+        <p class="product-detail-brand">Kave Home</p>
+
+        <p class="product-detail-intro">
+          Delicate white glass, softly ribbed silhouettes and
+          warm-toned ribbons bring a timeless charm to festive
+          interiors. Handcrafted using traditional glassblowing
+          techniques, the Irlo ornaments offer a refined
+          interpretation of classic Christmas decorations,
+          with subtle variations that make each piece unique.
+        </p>
+
+        <div class="product-detail-divider"></div>
+
+        <div class="product-detail-meta">
+
+          <div>
+            <span>Material</span>
+            <strong>95% Recycled Glass &middot; 5% Metal</strong>
+          </div>
+
+          <div>
+            <span>Colour</span>
+            <strong>White</strong>
+          </div>
+
+          <div>
+            <span>Dimensions</span>
+            <strong>13 &times; 13 &times; 13 cm</strong>
+          </div>
+
+          <div>
+            <span>Set</span>
+            <strong>2 Christmas Baubles</strong>
+          </div>
+
+          <div>
+            <span>Craftsmanship</span>
+            <strong>Handmade &middot; Blown Glass</strong>
+          </div>
+
+          <div>
+            <span>Finish</span>
+            <strong>Inked</strong>
+          </div>
+
+          <div>
+            <span>Collection</span>
+            <strong>Irlo</strong>
+          </div>
+
+          <div>
+            <span>Use</span>
+            <strong>Indoor Only</strong>
+          </div>
+
+        </div>
+
+        <div class="affiliate-action">
+
+          <a
+            href={affiliateUrl}
+            target="_blank"
+            rel="nofollow sponsored noopener"
+            class="product-shop-button"
+          >
+            Find It Here &rarr;
+          </a>
+
+          <p class="affiliate-note">
+            Affiliate link &middot; KASODI may earn a commission at no extra cost to you.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- WHY WE LOVE IT -->
+    <section class="why-we-love">
+
+      <div class="why-we-love-label">
+        KASODI NOTE
+      </div>
+
+      <div class="why-we-love-content">
+
+        <h2>Why we love it</h2>
+
+        <p>
+          There is something beautifully nostalgic about
+          traditional glass Christmas ornaments. Irlo captures
+          that feeling through its sculptural shape, delicate
+          ribbed detailing and understated white finish.
+          Its classic silhouette feels equally at home in
+          traditional and contemporary festive interiors.
+        </p>
+
+        <p>
+          We especially appreciate the individuality of each
+          handcrafted piece. Made from recycled glass using
+          traditional glassblowing techniques, these ornaments
+          bring character and a sense of craftsmanship to
+          seasonal decorating. Paired with natural greenery
+          and warm lights, they create a Christmas setting
+          that feels elegant, personal and timeless.
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- CARE -->
+    <section class="product-care">
+
+      <p class="product-detail-eyebrow">CARE</p>
+
+      <h2>Preserve their delicate beauty</h2>
+
+      <p>
+        Handle these glass ornaments with care. Gently remove
+        dust using a soft duster or clean with a damp cloth
+        and mild cleaner, drying immediately afterwards.
+        Store each piece carefully protected between festive
+        seasons. Irlo is designed exclusively for indoor use.
+      </p>
+
+    </section>
+
+    <!-- STYLE IT WITH -->
+    <section class="styling-ideas">
+
+      <div class="styling-heading">
+        <p>KASODI STYLING</p>
+        <h2>Style it with</h2>
+      </div>
+
+      <div class="styling-grid">
+
+        <div class="styling-card">
+          <span>01</span>
+          <h3>Velvet Ribbons</h3>
+
+          <p>
+            Introduce rich burgundy, warm brown or muted
+            champagne ribbons to complement the white glass
+            and create a beautifully layered festive palette.
+          </p>
+        </div>
+
+        <div class="styling-card">
+          <span>02</span>
+          <h3>Golden Accents</h3>
+
+          <p>
+            Pair the ornaments with delicate golden decorations
+            and warm white lights for a soft, luminous Christmas
+            setting with a touch of understated elegance.
+          </p>
+        </div>
+
+        <div class="styling-card">
+          <span>03</span>
+          <h3>Natural Greenery</h3>
+
+          <p>
+            Display Irlo among deep green fir branches,
+            pinecones and natural seasonal textures to
+            highlight its delicate white silhouette.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CONTINUE EXPLORING -->
+    <section class="continue-exploring">
+
+      <div class="continue-exploring-heading">
+        <p>KASODI EDIT</p>
+        <h2>Continue Exploring</h2>
+      </div>
+
+      <div class="continue-exploring-grid">
+
+        <a
+          href="/home-decor/bria-gold-led-christmas-wreath"
+          class="continue-card"
+        >
+
+          <div class="continue-card-image product-photo-with-credit">
+            <img
+              src="/images/home-decor/kave-home-bria-gold-led-christmas-wreath.avif"
+              alt="Bria Gold LED Christmas Wreath"
+              loading="lazy"
+            />
+
+            <span class="product-photo-credit">
+              Image: Kave Home
+            </span>
+          </div>
+
+          <div class="continue-card-info">
+            <span>SEASONAL DECOR</span>
+            <h3>Bria Gold LED Christmas Wreath</h3>
+            <p>Kave Home</p>
+            <strong>Discover &rarr;</strong>
+          </div>
+
+        </a>
+
+        <a
+          href="/home-decor/raze-beige-marble-linen-table-lamp"
+          class="continue-card"
+        >
+
+          <div class="continue-card-image">
+            <img
+              src="/images/home-decor/raze-continue-exploring.webp"
+              alt="Raze Beige Marble and Linen Table Lamp"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="continue-card-info">
+            <span>LIGHTING</span>
+            <h3>Raze Beige Marble &amp; Linen Table Lamp</h3>
+            <p>Kave Home</p>
+            <strong>Discover &rarr;</strong>
+          </div>
+
+        </a>
+
+        <a
+          href="/candles-fragrance/walnut-candle-holder-set"
+          class="continue-card"
+        >
+
+          <div class="continue-card-image">
+            <img
+              src="/images/candles-fragrance/sabaily-walnut-candle-holder-set.webp"
+              alt="Walnut Candle Holder Set"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="continue-card-info">
+            <span>CANDLES &amp; FRAGRANCE</span>
+            <h3>Walnut Candle Holder Set</h3>
+            <p>Sabai'ly</p>
+            <strong>Discover &rarr;</strong>
+          </div>
+
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="product-final-cta">
+
+      <p class="product-detail-eyebrow">
+        KAVE HOME &middot; IRLO
+      </p>
+
+      <h2>Timeless little treasures for the festive season.</h2>
+
+      <a
+        href={affiliateUrl}
+        target="_blank"
+        rel="nofollow sponsored noopener"
+        class="product-shop-button"
+      >
+        Find It Here &rarr;
+      </a>
+
+      <p class="affiliate-note affiliate-note-light">
+        Affiliate link &middot; KASODI may earn a commission at no extra cost to you.
+      </p>
+
+    </section>
+
+  </main>
+
+  <Footer />
+
+</body>
+
+</html>

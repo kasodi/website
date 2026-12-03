@@ -1,0 +1,368 @@
+
+---
+import '../../../styles/global.css';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+
+const productName = 'Oreti Embroidered Cotton & Linen Tablecloth';
+
+const productImage =
+  '/images/tableware/kave-home-oreti-embroidered-cotton-linen-tablecloth.avif';
+
+const affiliateUrl =
+  'https://kavehome.com/es/en/p/oreti-tablecloth-in-beige-cotton-and-linen-and-cocoa-embroidery-feature-150x250cm?utm_affcid=11111111&utm_medium=affiliate&utm_source=kasodi&utm_affaid=kasodi&utm_affcid=11111111';
+
+const canonicalUrl =
+  'https://kasodi.com/kitchen/tableware/oreti-embroidered-cotton-linen-tablecloth/';
+
+const description =
+  'Discover the Oreti embroidered cotton and linen tablecloth by Kave Home. Natural beige fabric, delicate gold-toned botanical embroidery and timeless elegance, selected by KASODI.';
+
+const relatedProducts = [
+  {
+    name: 'Varla Beige Ceramic Dessert Plate',
+    brand: 'Kave Home',
+    category: 'Plates',
+    image: '/images/tableware/kave-home-varla-beige-ceramic-dessert-plate.avif',
+    href: '/kitchen/tableware/varla-beige-ceramic-dessert-plate/',
+  },
+  {
+    name: 'Varla Small Beige Ceramic Bowl',
+    brand: 'Kave Home',
+    category: 'Bowls',
+    image: '/images/tableware/kave-home-varla-small-beige-ceramic-bowl.avif',
+    href: '/kitchen/tableware/varla-small-beige-ceramic-bowl/',
+  },
+  {
+    name: 'Varla Beige Ceramic Serving Tray',
+    brand: 'Kave Home',
+    category: 'Serveware',
+    image: '/images/tableware/kave-home-varla-beige-ceramic-tray.avif',
+    href: '/kitchen/tableware/varla-beige-ceramic-tray/',
+  },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>{productName} | KASODI</title>
+
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={`${productName} | KASODI`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={`https://kasodi.com${productImage}`} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={`${productName} | KASODI`} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={`https://kasodi.com${productImage}`} />
+  </head>
+
+  <body>
+    <Header />
+
+    <main class="product-detail-page">
+
+      <!-- BREADCRUMBS -->
+
+      <div class="product-breadcrumb">
+        <a href="/">Home</a>
+        <span>&middot;</span>
+        <a href="/kitchen">Kitchen</a>
+        <span>&middot;</span>
+        <a href="/kitchen/tableware">Tableware</a>
+        <span>&middot;</span>
+        <span>{productName}</span>
+      </div>
+
+      <!-- PRODUCT HERO -->
+
+      <section class="product-detail-hero selua-cutlery-hero">
+
+        <figure class="product-detail-image product-photo-with-credit">
+          <img
+            src={productImage}
+            alt="Oreti beige cotton and linen tablecloth with delicate gold-toned botanical embroidery by Kave Home"
+            fetchpriority="high"
+          />
+          <figcaption class="product-photo-credit">
+            Image: Kave Home
+          </figcaption>
+        </figure>
+
+        <div class="product-detail-content">
+
+          <span class="product-detail-eyebrow">
+            KASODI EDIT · TABLE LINEN
+          </span>
+
+          <h1>{productName}</h1>
+
+          <p class="product-detail-brand">
+            Kave Home
+          </p>
+
+          <p class="product-detail-intro">
+            A beautifully dressed table begins with the quiet
+            elegance of natural textiles. Crafted from an equal
+            blend of cotton and linen, the Oreti tablecloth
+            combines a soft natural beige palette with delicate
+            botanical embroidery in gold-toned lurex. Its tactile
+            surface and understated decorative details bring
+            warmth and refinement to intimate dinners, seasonal
+            gatherings and everyday moments worth celebrating.
+          </p>
+
+          <div class="product-detail-divider"></div>
+
+          <div class="product-detail-meta">
+
+            <div>
+              <span>Material</span>
+              <p>50% Cotton, 50% Linen</p>
+            </div>
+
+            <div>
+              <span>Colour</span>
+              <p>Natural Beige</p>
+            </div>
+
+            <div>
+              <span>Dimensions</span>
+              <p>150 × 250 cm</p>
+            </div>
+
+            <div>
+              <span>Detail</span>
+              <p>Gold-toned Embroidery</p>
+            </div>
+
+            <div>
+              <span>Shape</span>
+              <p>Rectangular</p>
+            </div>
+
+            <div>
+              <span>Weight</span>
+              <p>0.7 kg</p>
+            </div>
+
+            <div>
+              <span>Design</span>
+              <p>Kave Studio, 2024</p>
+            </div>
+
+            <div>
+              <span>Collection</span>
+              <p>Oreti</p>
+            </div>
+
+          </div>
+
+          <div class="affiliate-action">
+
+            <a
+              href={affiliateUrl}
+              class="product-shop-button"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              Find It Here →
+            </a>
+
+            <p class="affiliate-note">
+              Affiliate link · KASODI may earn a commission at no extra cost to you.
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- WHY WE LOVE IT -->
+
+      <section class="why-we-love">
+
+        <div class="why-we-love-label">
+          KASODI NOTE
+        </div>
+
+        <div class="why-we-love-content">
+
+          <h2>Why we love it</h2>
+
+          <p>
+            There is something timeless about the combination
+            of natural linen, soft cotton and thoughtfully
+            embroidered details. Oreti captures this balance
+            beautifully, bringing a subtle sense of occasion
+            to the table without feeling overly formal.
+          </p>
+
+          <p>
+            The delicate botanical motifs introduce a gentle
+            decorative rhythm, while the natural beige fabric
+            provides a versatile foundation for layered ceramics,
+            warm metallic accents and beautifully textured
+            glassware. Equally suited to a quiet Sunday lunch
+            or an elegant evening shared with friends.
+          </p>
+
+        </div>
+
+      </section>
+
+      <!-- CARE -->
+
+      <section class="product-care">
+
+        <h2>Care &amp; everyday use</h2>
+
+        <p>
+          Crafted from a blend of cotton and linen, the Oreti
+          tablecloth celebrates the natural texture and subtle
+          variations of its fabric. Suitable for indoor dining
+          and covered outdoor spaces.
+        </p>
+
+        <p>
+          Wash at a temperature below 40°C. Do not bleach
+          or tumble dry. Iron at a medium temperature and
+          avoid abrasive cleaning products. Keep away from
+          direct sunlight and sources of heat to preserve
+          the fabric and its embroidered details.
+        </p>
+
+      </section>
+
+      <!-- STYLE IT WITH -->
+
+      <section class="styling-ideas">
+
+        <div class="styling-heading">
+          <span>KASODI STYLING</span>
+          <h2>Style it with</h2>
+        </div>
+
+        <div class="styling-grid">
+
+          <div class="styling-card">
+            <span>01</span>
+            <h3>Romantic ceramic tableware</h3>
+            <p>
+              Pair with the Varla ceramic collection to
+              create a softly layered table setting.
+              Delicate embossed details and warm beige
+              tones complement the botanical embroidery.
+            </p>
+          </div>
+
+          <div class="styling-card">
+            <span>02</span>
+            <h3>Rich burgundy accents</h3>
+            <p>
+              Introduce burgundy cotton placemats or
+              napkins for a sophisticated contrast against
+              the natural beige fabric, adding warmth
+              and depth to the table.
+            </p>
+          </div>
+
+          <div class="styling-card">
+            <span>03</span>
+            <h3>Golden details and soft candlelight</h3>
+            <p>
+              Complete the setting with gold-toned
+              cutlery, delicate ribbed glassware and
+              softly glowing candles for an intimate,
+              quietly elegant dining atmosphere.
+            </p>
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- CONTINUE EXPLORING -->
+
+      <section class="continue-exploring">
+
+        <div class="continue-exploring-heading">
+          <span>THE KASODI EDIT</span>
+          <h2>Continue Exploring</h2>
+        </div>
+
+        <div class="continue-exploring-grid">
+
+          {relatedProducts.map((product) => (
+            <a class="continue-card" href={product.href}>
+
+              <div class="continue-card-image product-photo-with-credit">
+                <img
+                  src={product.image}
+                  alt={product.name}
+                  loading="lazy"
+                  decoding="async"
+                />
+
+                <span class="product-photo-credit">
+                  Image: Kave Home
+                </span>
+              </div>
+
+              <div class="continue-card-info">
+                <span>{product.category}</span>
+                <h3>{product.name}</h3>
+                <p>{product.brand}</p>
+                <u>Discover →</u>
+              </div>
+
+            </a>
+          ))}
+
+        </div>
+
+      </section>
+
+      <!-- FINAL CTA -->
+
+      <section class="product-final-cta">
+
+        <span>KASODI · CURATED LIVING</span>
+
+        <h2>Everyday rituals, beautifully dressed.</h2>
+
+        <p>
+          Thoughtfully chosen textiles that bring warmth,
+          natural texture and quiet elegance to the table.
+        </p>
+
+        <a
+          href={affiliateUrl}
+          class="product-shop-button"
+          target="_blank"
+          rel="sponsored noopener noreferrer"
+        >
+          Find It Here →
+        </a>
+
+        <p class="affiliate-note">
+          Affiliate link · KASODI may earn a commission at no extra cost to you.
+        </p>
+
+      </section>
+
+    </main>
+
+    <Footer />
+  </body>
+</html>

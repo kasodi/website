@@ -1,0 +1,385 @@
+---
+import '../../../styles/global.css';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+
+const productName = 'Joeyan Gold Rim Wine Glasses';
+
+const productImage =
+  '/images/kitchen/glassware/joeyan-gold-rim-wine-glasses.webp';
+
+const affiliateUrl =
+  'https://link.amazon/B01gqbedX';
+
+const canonicalUrl =
+  'https://kasodi.com/kitchen/glassware/joeyan-gold-rim-wine-glasses/';
+
+const description =
+  'Discover Joeyan gold rim wine glasses, a set of two hand-blown ribbed crystal glasses with a delicate golden finish. Selected by KASODI for elegant dining and festive table settings.';
+
+const relatedProducts = [
+  {
+    name: 'Oreti Embroidered Cotton & Linen Tablecloth',
+    brand: 'Kave Home',
+    category: 'Table Linen',
+    image: '/images/tableware/kave-home-oreti-embroidered-cotton-linen-tablecloth.avif',
+    href: '/kitchen/tableware/oreti-embroidered-cotton-linen-tablecloth/',
+  },
+  {
+    name: 'Varla Beige Ceramic Dessert Plate',
+    brand: 'Kave Home',
+    category: 'Plates',
+    image: '/images/tableware/kave-home-varla-beige-ceramic-dessert-plate.avif',
+    href: '/kitchen/tableware/varla-beige-ceramic-dessert-plate/',
+  },
+  {
+    name: 'Varla Beige Ceramic Serving Tray',
+    brand: 'Kave Home',
+    category: 'Serveware',
+    image: '/images/tableware/kave-home-varla-beige-ceramic-tray.avif',
+    href: '/kitchen/tableware/varla-beige-ceramic-tray/',
+  },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>{productName} | KASODI</title>
+
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={`${productName} | KASODI`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={`https://kasodi.com${productImage}`} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={`${productName} | KASODI`} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={`https://kasodi.com${productImage}`} />
+  </head>
+
+  <body>
+    <Header />
+
+    <main class="product-detail-page">
+
+      <!-- BREADCRUMBS -->
+
+      <div class="product-breadcrumb">
+        <a href="/">Home</a>
+        <span>&middot;</span>
+        <a href="/kitchen">Kitchen</a>
+        <span>&middot;</span>
+        <a href="/kitchen/glassware">Glassware</a>
+        <span>&middot;</span>
+        <span>{productName}</span>
+      </div>
+
+      <!-- PRODUCT HERO -->
+
+      <section class="product-detail-hero selua-cutlery-hero">
+
+        <figure class="product-detail-image product-photo-with-credit">
+          <img
+            src={productImage}
+            alt="Two ribbed Joeyan wine glasses with delicate gold rims on a festive linen-covered table with candlelight and evergreen branches"
+            fetchpriority="high"
+          />
+
+          <figcaption class="product-photo-credit">
+            AI-generated visual · KASODI
+          </figcaption>
+        </figure>
+
+        <div class="product-detail-content">
+
+          <span class="product-detail-eyebrow">
+            KASODI EDIT · WINE GLASSES
+          </span>
+
+          <h1>{productName}</h1>
+
+          <p class="product-detail-brand">
+            Joeyan
+          </p>
+
+          <p class="product-detail-intro">
+            Delicate golden rims, beautifully ribbed glass
+            and an elegant silhouette bring a quiet sense
+            of celebration to the table. Described by the
+            maker as hand-blown from lead-free crystal glass,
+            these wine glasses capture the warmth of
+            candlelight and complement thoughtfully layered
+            table settings. A refined choice for intimate
+            dinners, festive gatherings and special moments
+            shared with loved ones.
+          </p>
+
+          <div class="product-detail-divider"></div>
+
+          <div class="product-detail-meta">
+
+            <div>
+              <span>Material</span>
+              <p>Lead-free Crystal Glass</p>
+            </div>
+
+            <div>
+              <span>Colour</span>
+              <p>Clear &amp; Gold</p>
+            </div>
+
+            <div>
+              <span>Capacity</span>
+              <p>560 ml</p>
+            </div>
+
+            <div>
+              <span>Height</span>
+              <p>25 cm</p>
+            </div>
+
+            <div>
+              <span>Rim Diameter</span>
+              <p>Approx. 7.1 cm</p>
+            </div>
+
+            <div>
+              <span>Set</span>
+              <p>2 Wine Glasses</p>
+            </div>
+
+            <div>
+              <span>Craftsmanship</span>
+              <p>Hand-blown Glass</p>
+            </div>
+
+            <div>
+              <span>Detail</span>
+              <p>Ribbed Glass &amp; Gold Rim</p>
+            </div>
+
+          </div>
+
+          <div class="affiliate-action">
+
+            <a
+              href={affiliateUrl}
+              class="product-shop-button"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              Find It Here →
+            </a>
+
+            <p class="affiliate-note">
+              Affiliate link · KASODI may earn a commission at no extra cost to you.
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- WHY WE LOVE IT -->
+
+      <section class="why-we-love">
+
+        <div class="why-we-love-label">
+          KASODI NOTE
+        </div>
+
+        <div class="why-we-love-content">
+
+          <h2>Why we love it</h2>
+
+          <p>
+            There is something particularly beautiful about
+            glassware that catches the light. The delicate
+            vertical ribbing of these glasses creates a
+            subtle interplay of reflections, while the
+            golden rim introduces just the right amount
+            of understated luxury.
+          </p>
+
+          <p>
+            We especially love how naturally they complement
+            warm ceramics, embroidered linen and deep
+            burgundy accents. Their timeless silhouette
+            feels festive without being limited to a
+            particular season.
+          </p>
+
+          <p>
+            From candlelit Christmas dinners to relaxed
+            evening gatherings, these glasses bring a
+            little elegance to moments worth celebrating.
+          </p>
+
+        </div>
+
+      </section>
+
+      <!-- CARE -->
+
+      <section class="product-care">
+
+        <h2>Preserve their delicate golden finish</h2>
+
+        <p>
+          A little thoughtful care helps preserve the
+          clarity of the glass and its delicate golden
+          rim. We recommend gentle hand washing with
+          lukewarm water and mild washing-up liquid.
+          Avoid abrasive sponges and harsh cleaning
+          products.
+        </p>
+
+        <p>
+          Dry carefully with a soft, lint-free cloth.
+          Avoid sudden changes in temperature and do
+          not use in the microwave. As each glass is
+          described as hand-blown, subtle variations
+          may occur, contributing to the individual
+          character of each piece.
+        </p>
+
+      </section>
+
+      <!-- STYLE IT WITH -->
+
+      <section class="styling-ideas">
+
+        <div class="styling-heading">
+          <span>KASODI STYLING</span>
+          <h2>Style it with</h2>
+        </div>
+
+        <div class="styling-grid">
+
+          <div class="styling-card">
+            <span>01</span>
+
+            <h3>Embroidered linen</h3>
+
+            <p>
+              Pair the delicate golden rims with natural
+              cotton and linen textiles. Subtle botanical
+              embroidery creates a softly layered,
+              naturally elegant table.
+            </p>
+          </div>
+
+          <div class="styling-card">
+            <span>02</span>
+
+            <h3>Romantic ceramic tableware</h3>
+
+            <p>
+              Sculpted edges, delicate embossed details
+              and warm beige ceramics create a beautiful
+              contrast with the refined transparency
+              of the glassware.
+            </p>
+          </div>
+
+          <div class="styling-card">
+            <span>03</span>
+
+            <h3>Burgundy accents and candlelight</h3>
+
+            <p>
+              Introduce deep burgundy table linen,
+              natural evergreen branches and softly
+              glowing candles for a warm, intimate
+              and timeless festive atmosphere.
+            </p>
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- CONTINUE EXPLORING -->
+
+      <section class="continue-exploring">
+
+        <div class="continue-exploring-heading">
+          <span>THE KASODI EDIT</span>
+          <h2>Continue Exploring</h2>
+        </div>
+
+        <div class="continue-exploring-grid">
+
+          {relatedProducts.map((product) => (
+            <a class="continue-card" href={product.href}>
+
+              <div class="continue-card-image product-photo-with-credit">
+                <img
+                  src={product.image}
+                  alt={product.name}
+                  loading="lazy"
+                  decoding="async"
+                />
+
+                <span class="product-photo-credit">
+                  Image: Kave Home
+                </span>
+              </div>
+
+              <div class="continue-card-info">
+                <span>{product.category}</span>
+                <h3>{product.name}</h3>
+                <p>{product.brand}</p>
+                <u>Discover →</u>
+              </div>
+
+            </a>
+          ))}
+
+        </div>
+
+      </section>
+
+      <!-- FINAL CTA -->
+
+      <section class="product-final-cta">
+
+        <span>KASODI · CURATED LIVING</span>
+
+        <h2>Make every toast a little more beautiful.</h2>
+
+        <p>
+          Thoughtfully chosen glassware that brings warmth,
+          timeless elegance and a quiet sense of celebration
+          to the table.
+        </p>
+
+        <a
+          href={affiliateUrl}
+          class="product-shop-button"
+          target="_blank"
+          rel="sponsored noopener noreferrer"
+        >
+          Find It Here →
+        </a>
+
+        <p class="affiliate-note">
+          Affiliate link · KASODI may earn a commission at no extra cost to you.
+        </p>
+
+      </section>
+
+    </main>
+
+    <Footer />
+  </body>
+</html>

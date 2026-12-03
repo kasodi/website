@@ -1,0 +1,530 @@
+
+---
+import '../styles/global.css';
+import '../styles/product-page.css';
+
+import Header from './Header.astro';
+import Footer from './Footer.astro';
+import Analytics from './Analytics.astro';
+
+interface Props {
+  productName: string;
+  brand: string;
+  productImage: string;
+  imageAlt: string;
+  imageCredit: string;
+  affiliateUrl: string;
+  canonicalUrl: string;
+  description: string;
+  eyebrow: string;
+  intro: string;
+
+  seoTitle?: string;
+  socialDescription?: string;
+  socialImage?: string;
+  socialImageAlt?: string;
+  schemaDescription?: string;
+
+  pageClass?: string;
+  heroClass?: string;
+
+  breadcrumbs: {
+    name: string;
+    href: string;
+  }[];
+
+  specifications: {
+    label: string;
+    value: string;
+  }[];
+
+  whyWeLove: string[];
+
+  careEyebrow?: string;
+  careTitle: string;
+  care: string[];
+
+  stylingIntro?: string;
+
+  stylingIdeas: {
+    title: string;
+    text: string;
+  }[];
+
+  stylingOutro?: string;
+
+  editorialNote?: {
+    title: string;
+    paragraphs: string[];
+  };
+
+  relatedProducts: {
+    name: string;
+    brand: string;
+    category: string;
+    image: string;
+    href: string;
+    credit?: string;
+  }[];
+
+  finalEyebrow?: string;
+  finalTitle: string;
+  finalDescription?: string;
+
+  schemaDetails?: Record<string, unknown>;
+}
+
+const {
+  productName,
+  brand,
+  productImage,
+  imageAlt,
+  imageCredit,
+  affiliateUrl,
+  canonicalUrl,
+  description,
+  eyebrow,
+  intro,
+
+  seoTitle,
+  socialDescription,
+  socialImage,
+  socialImageAlt,
+  schemaDescription,
+
+  pageClass = '',
+  heroClass = '',
+
+  breadcrumbs,
+  specifications,
+  whyWeLove,
+
+  careEyebrow,
+  careTitle,
+  care,
+
+  stylingIntro,
+  stylingIdeas,
+  stylingOutro,
+
+  editorialNote,
+
+  relatedProducts,
+
+  finalEyebrow = 'KASODI · CURATED LIVING',
+  finalTitle,
+  finalDescription,
+
+  schemaDetails = {},
+} = Astro.props;
+
+const siteUrl = 'https://kasodi.com';
+
+const pageTitle =
+  seoTitle || `${productName} – ${brand} | KASODI`;
+
+const absoluteImage =
+  new URL(productImage, siteUrl).href;
+
+const absoluteSocialImage =
+  new URL(socialImage || productImage, siteUrl).href;
+
+const socialMetaDescription =
+  socialDescription || description;
+
+const socialMetaImageAlt =
+  socialImageAlt || imageAlt;
+
+const affiliateNote =
+  'Affiliate link · KASODI may earn a commission at no extra cost to you.';
+
+const productSchema = {
+  ...schemaDetails,
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  '@id': `${canonicalUrl}#product`,
+  name: productName,
+  description: schemaDescription || description,
+  url: canonicalUrl,
+  image: absoluteImage,
+  brand: {
+    '@type': 'Brand',
+    name: brand,
+  },
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    ...breadcrumbs.map((item, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: item.name,
+      item: new URL(item.href, siteUrl).href,
+    })),
+    {
+      '@type': 'ListItem',
+      position: breadcrumbs.length + 1,
+      name: productName,
+      item: canonicalUrl,
+    },
+  ],
+};
+---
+
+<!doctype html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ANALYTICS & COOKIE CONSENT -->
+
+    <Analytics />
+
+    <!-- SEO -->
+
+    <title>{pageTitle}</title>
+
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+
+    <link
+      rel="icon"
+      type="image/png"
+      href="/images/kasodi-favicon.png?v=2"
+    />
+
+    <!-- OPEN GRAPH -->
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="KASODI" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={socialMetaDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={absoluteSocialImage} />
+    <meta property="og:image:alt" content={socialMetaImageAlt} />
+
+    <!-- TWITTER CARD -->
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={socialMetaDescription} />
+    <meta name="twitter:image" content={absoluteSocialImage} />
+    <meta name="twitter:image:alt" content={socialMetaImageAlt} />
+
+    <!-- STRUCTURED DATA -->
+
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(productSchema)}
+    ></script>
+
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(breadcrumbSchema)}
+    ></script>
+
+  </head>
+
+  <body>
+
+    <Header />
+
+    <main class:list={[
+      'product-detail-page',
+      'kasodi-product-page',
+      pageClass
+    ]}>
+
+      <!-- BREADCRUMBS -->
+
+      <div class="product-breadcrumb">
+
+        {breadcrumbs.map((item) => (
+          <>
+            <a href={item.href}>{item.name}</a>
+            <span>&middot;</span>
+          </>
+        ))}
+
+        <span>{productName}</span>
+
+      </div>
+
+      <!-- PRODUCT HERO -->
+
+      <section class:list={[
+        'product-detail-hero',
+        'kasodi-product-hero',
+        heroClass
+      ]}>
+
+        <figure class="product-detail-image product-photo-with-credit">
+
+          <img
+            src={productImage}
+            alt={imageAlt}
+            fetchpriority="high"
+          />
+
+          <figcaption class="product-photo-credit">
+            {imageCredit}
+          </figcaption>
+
+        </figure>
+
+        <div class="product-detail-content">
+
+          <span class="product-detail-eyebrow">
+            {eyebrow}
+          </span>
+
+          <h1>{productName}</h1>
+
+          <p class="product-detail-brand">
+            {brand}
+          </p>
+
+          <p class="product-detail-intro">
+            {intro}
+          </p>
+
+          <div class="product-detail-divider"></div>
+
+          <div class="product-detail-meta">
+
+            {specifications.map((item) => (
+              <div>
+                <span>{item.label}</span>
+                <p>{item.value}</p>
+              </div>
+            ))}
+
+          </div>
+
+          <div class="affiliate-action">
+
+            <a
+              href={affiliateUrl}
+              class="product-shop-button"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              Find It Here →
+            </a>
+
+            <p class="affiliate-note">
+              {affiliateNote}
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- WHY WE LOVE IT -->
+
+      <section class="why-we-love">
+
+        <div class="why-we-love-label">
+          KASODI NOTE
+        </div>
+
+        <div class="why-we-love-content">
+
+          <h2>Why we love it</h2>
+
+          {whyWeLove.map((paragraph) => (
+            <p>{paragraph}</p>
+          ))}
+
+        </div>
+
+      </section>
+
+      <!-- CARE -->
+
+      <section class="product-care">
+
+        {careEyebrow && (
+          <span class="product-detail-eyebrow">
+            {careEyebrow}
+          </span>
+        )}
+
+        <h2>{careTitle}</h2>
+
+        {care.map((paragraph) => (
+          <p>{paragraph}</p>
+        ))}
+
+      </section>
+
+      <!-- STYLE IT WITH -->
+
+      <section class="styling-ideas">
+
+        <div class="styling-heading">
+
+          <span>KASODI STYLING</span>
+
+          <h2>Style it with</h2>
+
+          {stylingIntro && (
+            <div class="styling-intro">
+              {stylingIntro}
+            </div>
+          )}
+
+        </div>
+
+        <div class="styling-grid">
+
+          {stylingIdeas.map((idea, index) => (
+            <div class="styling-card">
+
+              <span>
+                {String(index + 1).padStart(2, '0')}
+              </span>
+
+              <h3>{idea.title}</h3>
+
+              <p>{idea.text}</p>
+
+            </div>
+          ))}
+
+        </div>
+
+        {stylingOutro && (
+          <p class="styling-outro">
+            {stylingOutro}
+          </p>
+        )}
+
+      </section>
+
+      <!-- OPTIONAL EDITORIAL NOTE -->
+
+      {editorialNote && (
+        <section class="why-we-love">
+
+          <div class="why-we-love-label">
+            KASODI NOTE
+          </div>
+
+          <div class="why-we-love-content">
+
+            <h2>{editorialNote.title}</h2>
+
+            {editorialNote.paragraphs.map((paragraph) => (
+              <p>{paragraph}</p>
+            ))}
+
+          </div>
+
+        </section>
+      )}
+
+      <!-- CONTINUE EXPLORING -->
+
+      <section class="continue-exploring">
+
+        <div class="continue-exploring-heading">
+
+          <span>THE KASODI EDIT</span>
+
+          <h2>Continue Exploring</h2>
+
+        </div>
+
+        <div class="continue-exploring-grid">
+
+          {relatedProducts.map((product) => (
+            <a class="continue-card" href={product.href}>
+
+              <div class="continue-card-image product-photo-with-credit">
+
+                <img
+                  src={product.image}
+                  alt={product.name}
+                  loading="lazy"
+                  decoding="async"
+                />
+
+                {product.credit && (
+                  <span class="product-photo-credit">
+                    {product.credit}
+                  </span>
+                )}
+
+              </div>
+
+              <div class="continue-card-info">
+
+                <span>{product.category}</span>
+
+                <h3>{product.name}</h3>
+
+                <p>{product.brand}</p>
+
+                <u>Discover →</u>
+
+              </div>
+
+            </a>
+          ))}
+
+        </div>
+
+      </section>
+
+      <!-- FINAL CTA -->
+
+      <section class="product-final-cta">
+
+        <span>{finalEyebrow}</span>
+
+        <h2>{finalTitle}</h2>
+
+        {finalDescription && (
+          <p>{finalDescription}</p>
+        )}
+
+        <a
+          href={affiliateUrl}
+          class="product-shop-button"
+          target="_blank"
+          rel="sponsored noopener noreferrer"
+        >
+          Find It Here →
+        </a>
+
+        <p class="affiliate-note">
+          {affiliateNote}
+        </p>
+
+      </section>
+
+    </main>
+
+    <Footer />
+
+  </body>
+
+</html>
+
+<style>
+  .styling-intro,
+  .styling-outro {
+    margin: 16px 0 0;
+    font-size: 16px;
+    line-height: 1.85;
+    color: #5f554a;
+  }
+</style>

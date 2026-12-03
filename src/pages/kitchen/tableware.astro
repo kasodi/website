@@ -5,6 +5,54 @@ import Footer from '../../components/Footer.astro';
 
 const products = [
     {
+    name: 'Oreti Embroidered Cotton & Linen Tablecloth',
+    brand: 'Kave Home',
+    category: 'Table Linen',
+    image: '/images/tableware/kave-home-oreti-embroidered-cotton-linen-tablecloth.avif',
+    href: '/kitchen/tableware/oreti-embroidered-cotton-linen-tablecloth/',
+    imageCredit: 'Image: Kave Home',
+  },
+    {
+    name: 'Varla Beige Ceramic Dessert Plate',
+    brand: 'Kave Home',
+    category: 'Plates',
+    image: '/images/tableware/kave-home-varla-beige-ceramic-dessert-plate.avif',
+    href: '/kitchen/tableware/varla-beige-ceramic-dessert-plate/',
+    imageCredit: 'Image: Kave Home',
+  },
+  {
+  name: 'Varla Small Beige Ceramic Bowl',
+  brand: 'Kave Home',
+  category: 'Bowls',
+  image: '/images/tableware/kave-home-varla-small-beige-ceramic-bowl.avif',
+  href: '/kitchen/tableware/varla-small-beige-ceramic-bowl/',
+  imageCredit: 'Image: Kave Home',
+},
+    {
+    name: 'Varla Beige Ceramic Serving Tray',
+    brand: 'Kave Home',
+    category: 'Serveware',
+    image: '/images/tableware/kave-home-varla-beige-ceramic-tray.avif',
+    href: '/kitchen/tableware/varla-beige-ceramic-tray/',
+    imageCredit: 'Image: Kave Home',
+  },
+  {
+  name: 'Lerava Burgundy Cotton Placemats',
+  brand: 'Kave Home',
+  category: 'Table Linen',
+  image: '/images/tableware/kave-home-lerava-burgundy-cotton-placemats.avif',
+  href: '/kitchen/tableware/lerava-burgundy-cotton-placemats/',
+  imageCredit: 'Image: Kave Home',
+},
+        {
+        name: 'Selua Gold Stainless Steel Cutlery Set',
+        brand: 'Kave Home',
+        category: 'Cutlery',
+        image: '/images/kitchen/kave-home-selua-gold-stainless-steel-cutlery-set.avif',
+        href: '/kitchen/selua-gold-stainless-steel-cutlery-set/',
+        imageCredit: 'Image: Kave Home',
+      },
+    {
     name: 'White Ruffled Linen Round Tablecloth',
     brand: 'Linen Couture',
     category: 'Table Linen',
@@ -130,20 +178,29 @@ const products = [
         </div>
 
         <div class="product-grid">
-          {products.map((product) => (
-            <a class="product" href={product.href}>
-              <img src={product.image} alt={product.name} />
+  {products.map((product) => (
+    <a class="product" href={product.href}>
 
-              <span>{product.category}</span>
+      <div class="product-image-wrap">
+        <img src={product.image} alt={product.name} />
 
-              <h2>{product.name}</h2>
+        {product.imageCredit && (
+          <div class="product-image-credit">
+            {product.imageCredit}
+          </div>
+        )}
+      </div>
 
-              <p>{product.brand}</p>
+      <span>{product.category}</span>
 
-              <u>Discover &rarr;</u>
-            </a>
-          ))}
-        </div>
+      <h2>{product.name}</h2>
+
+      <p>{product.brand}</p>
+
+      <u>Discover &rarr;</u>
+    </a>
+  ))}
+</div>
       </section>
     </main>
 

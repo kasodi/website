@@ -3579,3 +3579,326 @@ nav a:hover {
 .hero-image.hero-slider picture {
   display: contents;
 }
+/* =========================================
+   KASODI — PRODUCT IMAGE CREDITS
+========================================= */
+
+.product-image-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.product-image-credit {
+  position: absolute;
+  bottom: 10px;
+  left: 12px;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.4;
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.7);
+  pointer-events: none;
+}
+
+/* Mobile */
+
+@media (max-width: 520px) {
+  .product-image-credit {
+    bottom: 7px;
+    left: 8px;
+    font-size: 9px;
+  }
+}
+/* =========================================
+   KASODI — IRLO CHRISTMAS BAUBLES HERO
+========================================= */
+
+@media (min-width: 901px) {
+
+  .product-detail-hero.irlo-baubles-hero {
+    align-items: stretch;
+    padding-bottom: 0;
+  }
+
+  .irlo-baubles-hero .product-detail-image {
+    position: relative;
+    margin-bottom: 0;
+    overflow: hidden;
+  }
+
+  .irlo-baubles-hero .product-detail-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+
+  .irlo-baubles-hero .product-detail-content {
+    padding-bottom: 32px;
+  }
+
+}
+/* =========================================
+   KASODI — SELUA CUTLERY PRODUCT HERO
+========================================= */
+
+@media (min-width: 901px) {
+
+  .selua-cutlery-hero {
+    padding-bottom: 0;
+    align-items: stretch;
+  }
+
+  .selua-cutlery-hero .product-detail-image {
+    position: relative;
+  }
+
+  .selua-cutlery-hero .product-detail-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+    object-fit: cover;
+    display: block;
+  }
+
+  .selua-cutlery-hero .product-detail-content {
+    padding-bottom: 32px;
+  }
+
+}
+/* =========================================
+   KASODI — SORGENTE PRODUCT PAGE
+========================================= */
+
+/* SECTION LABELS */
+
+.sorgente-product-page .styling-heading > span,
+.sorgente-product-page .continue-exploring-heading > span {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--light-brown);
+}
+
+/* CARE */
+
+.sorgente-product-page .product-care h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+}
+
+.sorgente-product-page .product-care p {
+  margin-bottom: 16px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #62594f;
+}
+
+/* FINAL CTA */
+
+.sorgente-product-page .product-final-cta > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #c6b8a4;
+}
+
+.sorgente-product-page .product-final-cta > p:not(.affiliate-note) {
+  max-width: 580px;
+  margin: 0 auto 28px;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #f5f0e8;
+}
+
+.sorgente-product-page .product-final-cta .product-shop-button {
+  background: #e8dfd0;
+  color: #30291f;
+  min-height: 44px;
+}
+
+.sorgente-product-page .product-final-cta .product-shop-button:hover {
+  background: #ffffff;
+  color: #30291f;
+}
+
+.sorgente-product-page .product-final-cta .affiliate-note {
+  max-width: 430px;
+  margin: 16px auto 0;
+  color: #c6b8a4;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* TABLET & MOBILE */
+
+@media (max-width: 900px) {
+
+  .sorgente-product-page .product-detail-meta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 24px;
+  }
+
+  .sorgente-product-page .product-detail-meta p {
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+
+  .sorgente-product-page .affiliate-action {
+    margin-top: 30px;
+    padding-bottom: 36px;
+  }
+
+  .sorgente-product-page .affiliate-action .affiliate-note {
+    font-size: 11px;
+    line-height: 1.6;
+  }
+
+  .sorgente-product-page .product-care {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 48px 0 24px;
+  }
+
+  .sorgente-product-page .styling-ideas {
+    padding: 36px 0 40px;
+  }
+
+  .sorgente-product-page .styling-heading {
+    margin-bottom: 30px;
+  }
+
+  .sorgente-product-page .styling-grid {
+    gap: 0;
+  }
+
+  .sorgente-product-page .styling-card {
+    padding: 26px 0;
+  }
+
+  .sorgente-product-page .styling-card span {
+    margin-bottom: 14px;
+  }
+
+  .sorgente-product-page .styling-card p {
+    max-width: 100%;
+  }
+
+  .sorgente-product-page .continue-exploring {
+    padding-top: 30px;
+  }
+}
+
+/* MOBILE — SMALL SCREENS */
+
+@media (max-width: 600px) {
+
+  .sorgente-product-page .product-detail-meta {
+    gap: 18px 16px;
+  }
+
+  .sorgente-product-page .affiliate-action {
+    margin-top: 28px;
+  }
+
+  .sorgente-product-page .affiliate-action .product-shop-button {
+    display: block;
+    width: 100%;
+    min-height: 44px;
+    text-align: center;
+  }
+
+  .sorgente-product-page .affiliate-action .affiliate-note {
+    text-align: center;
+  }
+
+  .sorgente-product-page .product-care h2 {
+    font-size: 38px;
+    line-height: 1.05;
+  }
+
+  .sorgente-product-page .product-care p {
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  .sorgente-product-page .styling-card h3 {
+    font-size: 26px;
+    line-height: 1.2;
+  }
+
+  .sorgente-product-page .product-final-cta {
+    padding: 60px 5%;
+  }
+
+  .sorgente-product-page .product-final-cta h2 {
+    margin-bottom: 24px;
+  }
+
+  .sorgente-product-page .product-final-cta .product-shop-button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* =========================================
+   KASODI — SORGENTE DESKTOP SPACING
+   ========================================= */
+
+@media (min-width: 901px) {
+
+  /* Header → Breadcrumbs */
+
+  .sorgente-product-page .product-breadcrumb {
+    padding-top: 24px;
+    padding-bottom: 4px;
+  }
+
+  /* Breadcrumbs → Product Hero */
+
+  .sorgente-product-page .product-detail-hero {
+    padding-top: 24px;
+  }
+
+  /* Care → Style it with */
+
+  .sorgente-product-page .product-care {
+    padding-bottom: 24px;
+  }
+
+  .sorgente-product-page .styling-ideas {
+    padding-top: 36px;
+    padding-bottom: 28px;
+  }
+
+  /* Style it with → Continue Exploring */
+
+  .sorgente-product-page .styling-card {
+    padding-bottom: 16px;
+  }
+
+  .sorgente-product-page .continue-exploring {
+    padding-top: 32px;
+  }
+
+}

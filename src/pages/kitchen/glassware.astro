@@ -5,6 +5,48 @@ import Footer from '../../components/Footer.astro';
 
 const products = [
   {
+  name: 'Sorgente Long Drink Glasses',
+  brand: 'Bormioli Rocco',
+  category: 'Organic Glassware',
+  image: '/images/kitchen/glassware/bormioli-rocco-sorgente-long-drink-glasses.webp',
+  href: '/kitchen/glassware/bormioli-rocco-sorgente-long-drink-glasses/',
+},
+  {
+    name: 'NewMoon Long Drink Glasses',
+    brand: 'Villeroy & Boch',
+    category: 'Sculptural Glassware',
+    image: '/images/kitchen/glassware/villeroy-boch-newmoon-long-drink-glasses.webp',
+    href: '/kitchen/glassware/villeroy-boch-newmoon-long-drink-glasses/',
+  },
+  {
+    name: 'Laudon Red Whisky Tumbler',
+    brand: 'Riedel',
+    category: 'Statement Glassware',
+    image: '/images/kitchen/glassware/riedel-laudon-red-whisky-tumbler.webp',
+    href: '/kitchen/glassware/riedel-laudon-red-whisky-tumbler/',
+  },
+  {
+    name: 'Grand Royal Water Glasses',
+    brand: 'Villeroy & Boch',
+    category: 'Timeless Glassware',
+    image: '/images/kitchen/glassware/villeroy-boch-grand-royal-water-glasses.webp',
+    href: '/kitchen/glassware/villeroy-boch-grand-royal-water-glasses/',
+  },
+  {
+    name: 'NewMoon Red Wine Glasses',
+    brand: 'Villeroy & Boch',
+    category: 'Glassware',
+    image: '/images/kitchen/glassware/villeroy-boch-newmoon-red-wine-glasses.webp',
+    href: '/kitchen/glassware/villeroy-boch-newmoon-red-wine-glasses/',
+  },
+  {
+    name: 'Joeyan Gold Rim Wine Glasses',
+    brand: 'Joeyan',
+    category: 'Glassware',
+    image: '/images/kitchen/glassware/joeyan-gold-rim-wine-glasses.webp',
+    href: '/kitchen/glassware/joeyan-gold-rim-wine-glasses/',
+  },
+  {
     name: 'Boston Green Wine Glass',
     brand: 'Villeroy & Boch',
     category: 'Glassware',
@@ -39,6 +81,13 @@ const products = [
     image: '/images/tableware/kave-home-talora-carved-glass-decanter.webp',
     href: '/kitchen/glassware/talora-carved-glass-decanter/',
   },
+  {
+    name: 'Toy’s Delight Beer Glasses',
+    brand: 'Villeroy & Boch',
+    category: 'Festive Glassware',
+    image: '/images/kitchen/glassware/villeroy-boch-toys-delight-beer-glasses.webp',
+    href: '/kitchen/glassware/villeroy-boch-toys-delight-beer-glasses/',
+  },
 ];
 ---
 
@@ -59,7 +108,11 @@ const products = [
       type="image/png"
       href="/images/kasodi-favicon.png?v=2"
     />
-      <link rel="canonical" href="https://kasodi.com/kitchen/glassware/" />
+
+    <link
+      rel="canonical"
+      href="https://kasodi.com/kitchen/glassware/"
+    />
   </head>
 
   <body>
@@ -127,17 +180,17 @@ const products = [
   }
 
   .collection-parent {
-  display: inline-block;
-  width: max-content;
-  font-size: 11px;
-  letter-spacing: 0.28em;
-  color: #9a6b3b;
-  text-decoration: none;
-}
+    display: inline-block;
+    width: max-content;
+    font-size: 11px;
+    letter-spacing: 0.28em;
+    color: #9a6b3b;
+    text-decoration: none;
+  }
 
-.collection-parent:hover {
-  opacity: 0.65;
-}
+  .collection-parent:hover {
+    opacity: 0.65;
+  }
 
   .collection-head h1 {
     font-family: "Cormorant Garamond", Georgia, serif;

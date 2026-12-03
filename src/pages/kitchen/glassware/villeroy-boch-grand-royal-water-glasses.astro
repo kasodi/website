@@ -1,0 +1,401 @@
+---
+import '../../../styles/global.css';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+
+const productName = 'Grand Royal Water Glasses';
+
+const productImage =
+  '/images/kitchen/glassware/villeroy-boch-grand-royal-water-glasses.webp';
+
+const affiliateUrl =
+  'https://link.amazon/B0bNb54iu';
+
+const canonicalUrl =
+  'https://kasodi.com/kitchen/glassware/villeroy-boch-grand-royal-water-glasses/';
+
+const description =
+  'Discover Villeroy & Boch Grand Royal water glasses, featuring elegant stems and intricate geometric crystal detailing. Selected by KASODI for timeless table settings and refined everyday living.';
+
+const relatedProducts = [
+  {
+    name: 'NewMoon Red Wine Glasses',
+    brand: 'Villeroy & Boch',
+    category: 'Glassware',
+    image: '/images/kitchen/glassware/villeroy-boch-newmoon-red-wine-glasses.webp',
+    href: '/kitchen/glassware/villeroy-boch-newmoon-red-wine-glasses/',
+    credit: 'AI-generated visual · KASODI',
+  },
+  {
+    name: 'Oreti Embroidered Cotton & Linen Tablecloth',
+    brand: 'Kave Home',
+    category: 'Table Linen',
+    image: '/images/tableware/kave-home-oreti-embroidered-cotton-linen-tablecloth.avif',
+    href: '/kitchen/tableware/oreti-embroidered-cotton-linen-tablecloth/',
+    credit: 'Image: Kave Home',
+  },
+  {
+    name: 'Varla Beige Ceramic Dessert Plate',
+    brand: 'Kave Home',
+    category: 'Plates',
+    image: '/images/tableware/kave-home-varla-beige-ceramic-dessert-plate.avif',
+    href: '/kitchen/tableware/varla-beige-ceramic-dessert-plate/',
+    credit: 'Image: Kave Home',
+  },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>{productName} – Villeroy &amp; Boch | KASODI</title>
+
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+
+    <link
+      rel="icon"
+      type="image/png"
+      href="/images/kasodi-favicon.png?v=2"
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={`${productName} – Villeroy & Boch | KASODI`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={`https://kasodi.com${productImage}`} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={`${productName} – Villeroy & Boch | KASODI`} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={`https://kasodi.com${productImage}`} />
+  </head>
+
+  <body>
+    <Header />
+
+    <main class="product-detail-page">
+
+      <!-- BREADCRUMBS -->
+
+      <div class="product-breadcrumb">
+        <a href="/">Home</a>
+        <span>&middot;</span>
+        <a href="/kitchen">Kitchen</a>
+        <span>&middot;</span>
+        <a href="/kitchen/glassware">Glassware</a>
+        <span>&middot;</span>
+        <span>{productName}</span>
+      </div>
+
+      <!-- PRODUCT HERO -->
+
+      <section class="product-detail-hero selua-cutlery-hero">
+
+        <figure class="product-detail-image product-photo-with-credit">
+
+          <img
+            src={productImage}
+            alt="Editorial illustration of a Villeroy & Boch Grand Royal water glass with geometric crystal detailing, sparkling water and a slice of lemon in a warm Mediterranean table setting"
+            fetchpriority="high"
+          />
+
+          <figcaption class="product-photo-credit">
+            AI-generated visual · KASODI
+          </figcaption>
+
+        </figure>
+
+        <div class="product-detail-content">
+
+          <span class="product-detail-eyebrow">
+            KASODI EDIT · TIMELESS GLASSWARE
+          </span>
+
+          <h1>{productName}</h1>
+
+          <p class="product-detail-brand">
+            Villeroy &amp; Boch
+          </p>
+
+          <p class="product-detail-intro">
+            Classic elegance meets intricate geometric detailing
+            in the Grand Royal collection by Villeroy &amp; Boch.
+            A gently flared bowl, beautifully faceted lower
+            section and slender stem create a refined silhouette
+            with a distinctly timeless character.
+            Whether filled with sparkling water, fresh juice
+            or a simple slice of lemon, these glasses bring
+            a sense of occasion to everyday moments.
+            An elegant addition to both relaxed lunches
+            and thoughtfully arranged dinner tables.
+          </p>
+
+          <div class="product-detail-divider"></div>
+
+          <div class="product-detail-meta">
+
+            <div>
+              <span>Material</span>
+              <p>Crystal Glass</p>
+            </div>
+
+            <div>
+              <span>Colour</span>
+              <p>Clear</p>
+            </div>
+
+            <div>
+              <span>Collection</span>
+              <p>Grand Royal</p>
+            </div>
+
+            <div>
+              <span>Design</span>
+              <p>Geometric Detailing</p>
+            </div>
+
+            <div>
+              <span>Type</span>
+              <p>Stemmed Water Glass</p>
+            </div>
+
+            <div>
+              <span>Care</span>
+              <p>Dishwasher Safe</p>
+            </div>
+
+          </div>
+
+          <div class="affiliate-action">
+
+            <a
+              href={affiliateUrl}
+              class="product-shop-button"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              Find It Here →
+            </a>
+
+            <p class="affiliate-note">
+              Affiliate link · KASODI may earn a commission at no extra cost to you.
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- WHY WE LOVE IT -->
+
+      <section class="why-we-love">
+
+        <div class="why-we-love-label">
+          KASODI NOTE
+        </div>
+
+        <div class="why-we-love-content">
+
+          <h2>Why we love it</h2>
+
+          <p>
+            There is something quietly luxurious about
+            serving even the simplest drink in a beautifully
+            designed glass. Grand Royal captures this idea
+            through its classical proportions and intricate
+            geometric detailing.
+          </p>
+
+          <p>
+            We particularly love the contrast between
+            the smooth, transparent upper bowl and the
+            decorative facets below. As natural light
+            passes through the glass, the pattern creates
+            delicate reflections that add depth and
+            character to the table.
+          </p>
+
+          <p>
+            Rather than being reserved exclusively for
+            special occasions, these glasses can become
+            part of everyday rituals. From sparkling water
+            with lemon on a sunny afternoon to an intimate
+            evening dinner, they offer a timeless expression
+            of understated elegance.
+          </p>
+
+        </div>
+
+      </section>
+
+      <!-- CARE -->
+
+      <section class="product-care">
+
+        <h2>Care for your crystal glassware</h2>
+
+        <p>
+          According to the product listing, the Grand Royal
+          water glasses are dishwasher safe. Follow the
+          manufacturer's care instructions and leave
+          sufficient space between each glass to prevent
+          contact during washing.
+        </p>
+
+        <p>
+          For gentle hand washing, use lukewarm water
+          and mild washing-up liquid. Dry carefully with
+          a soft, lint-free cloth to maintain their clarity
+          and shine. Avoid abrasive cleaning products,
+          sudden temperature changes and excessive
+          pressure on the stems.
+        </p>
+
+      </section>
+
+      <!-- STYLE IT WITH -->
+
+      <section class="styling-ideas">
+
+        <div class="styling-heading">
+          <span>KASODI STYLING</span>
+          <h2>Style it with</h2>
+        </div>
+
+        <div class="styling-grid">
+
+          <div class="styling-card">
+
+            <span>01</span>
+
+            <h3>Natural linen and warm neutrals</h3>
+
+            <p>
+              Pair the decorative glassware with natural
+              linen in ivory, oatmeal or soft beige.
+              The simplicity of these textures allows
+              the intricate geometric detailing to
+              become the focal point of the table.
+            </p>
+
+          </div>
+
+          <div class="styling-card">
+
+            <span>02</span>
+
+            <h3>Timeless porcelain and ceramics</h3>
+
+            <p>
+              Introduce classic white porcelain,
+              warm-toned ceramics or subtly textured
+              stoneware. The combination of delicate
+              glass and natural materials creates
+              an elegant yet welcoming atmosphere.
+            </p>
+
+          </div>
+
+          <div class="styling-card">
+
+            <span>03</span>
+
+            <h3>Fresh citrus and seasonal greenery</h3>
+
+            <p>
+              Serve sparkling water with fresh lemon
+              or lime and complete the setting with
+              simple botanical arrangements.
+              A few natural details bring freshness
+              and Mediterranean character to the table
+              throughout the year.
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- CONTINUE EXPLORING -->
+
+      <section class="continue-exploring">
+
+        <div class="continue-exploring-heading">
+          <span>THE KASODI EDIT</span>
+          <h2>Continue Exploring</h2>
+        </div>
+
+        <div class="continue-exploring-grid">
+
+          {relatedProducts.map((product) => (
+            <a class="continue-card" href={product.href}>
+
+              <div class="continue-card-image product-photo-with-credit">
+
+                <img
+                  src={product.image}
+                  alt={product.name}
+                  loading="lazy"
+                  decoding="async"
+                />
+
+                <span class="product-photo-credit">
+                  {product.credit}
+                </span>
+
+              </div>
+
+              <div class="continue-card-info">
+                <span>{product.category}</span>
+                <h3>{product.name}</h3>
+                <p>{product.brand}</p>
+                <u>Discover →</u>
+              </div>
+
+            </a>
+          ))}
+
+        </div>
+
+      </section>
+
+      <!-- FINAL CTA -->
+
+      <section class="product-final-cta">
+
+        <span>KASODI · CURATED LIVING</span>
+
+        <h2>Everyday rituals, beautifully elevated.</h2>
+
+        <p>
+          Timeless glassware that brings quiet sophistication,
+          delicate reflections and a sense of occasion
+          to the simplest moments of everyday living.
+        </p>
+
+        <a
+          href={affiliateUrl}
+          class="product-shop-button"
+          target="_blank"
+          rel="sponsored noopener noreferrer"
+        >
+          Find It Here →
+        </a>
+
+        <p class="affiliate-note">
+          Affiliate link · KASODI may earn a commission at no extra cost to you.
+        </p>
+
+      </section>
+
+    </main>
+
+    <Footer />
+  </body>
+</html>

@@ -1,0 +1,279 @@
+
+/* =========================================================
+   KASODI — UNIVERSAL PRODUCT PAGE
+   ========================================================= */
+
+
+/* =========================================================
+   DESKTOP — PRODUCT HERO
+   ========================================================= */
+
+@media (min-width: 901px) {
+
+  .kasodi-product-hero {
+    padding-bottom: 0;
+    align-items: stretch;
+  }
+
+  .kasodi-product-hero .product-detail-image {
+    position: relative;
+  }
+
+  .kasodi-product-hero .product-detail-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+    object-fit: cover;
+    display: block;
+  }
+
+  .kasodi-product-hero .product-detail-content {
+    padding-bottom: 32px;
+  }
+
+}
+
+
+/* =========================================================
+   SECTION LABELS
+   ========================================================= */
+
+.kasodi-product-page .styling-heading > span,
+.kasodi-product-page .continue-exploring-heading > span {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--light-brown);
+}
+
+
+/* =========================================================
+   PRODUCT CARE
+   ========================================================= */
+
+.kasodi-product-page .product-care h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+}
+
+.kasodi-product-page .product-care p {
+  margin-bottom: 16px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #62594f;
+}
+
+
+/* =========================================================
+   FINAL CTA
+   ========================================================= */
+
+.kasodi-product-page .product-final-cta > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #c6b8a4;
+}
+
+.kasodi-product-page .product-final-cta > p:not(.affiliate-note) {
+  max-width: 580px;
+  margin: 0 auto 28px;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #f5f0e8;
+}
+
+.kasodi-product-page .product-final-cta .product-shop-button {
+  background: #e8dfd0;
+  color: #30291f;
+  min-height: 44px;
+}
+
+.kasodi-product-page .product-final-cta .product-shop-button:hover {
+  background: #ffffff;
+  color: #30291f;
+}
+
+.kasodi-product-page .product-final-cta .affiliate-note {
+  max-width: 430px;
+  margin: 16px auto 0;
+  color: #c6b8a4;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: center;
+}
+
+
+/* =========================================================
+   TABLET & MOBILE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  .kasodi-product-page .product-detail-meta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 24px;
+  }
+
+  .kasodi-product-page .product-detail-meta p {
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+
+  .kasodi-product-page .affiliate-action {
+    margin-top: 30px;
+    padding-bottom: 36px;
+  }
+
+  .kasodi-product-page .affiliate-action .affiliate-note {
+    font-size: 11px;
+    line-height: 1.6;
+  }
+
+  .kasodi-product-page .product-care {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 48px 0 24px;
+  }
+
+  .kasodi-product-page .styling-ideas {
+    padding: 36px 0 40px;
+  }
+
+  .kasodi-product-page .styling-heading {
+    margin-bottom: 30px;
+  }
+
+  .kasodi-product-page .styling-grid {
+    gap: 0;
+  }
+
+  .kasodi-product-page .styling-card {
+    padding: 26px 0;
+  }
+
+  .kasodi-product-page .styling-card span {
+    margin-bottom: 14px;
+  }
+
+  .kasodi-product-page .styling-card p {
+    max-width: 100%;
+  }
+
+  .kasodi-product-page .continue-exploring {
+    padding-top: 30px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE — SMALL SCREENS
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .kasodi-product-page .product-detail-meta {
+    gap: 18px 16px;
+  }
+
+  .kasodi-product-page .affiliate-action {
+    margin-top: 28px;
+  }
+
+  .kasodi-product-page .affiliate-action .product-shop-button {
+    display: block;
+    width: 100%;
+    min-height: 44px;
+    text-align: center;
+  }
+
+  .kasodi-product-page .affiliate-action .affiliate-note {
+    text-align: center;
+  }
+
+  .kasodi-product-page .product-care h2 {
+    font-size: 38px;
+    line-height: 1.05;
+  }
+
+  .kasodi-product-page .product-care p {
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  .kasodi-product-page .styling-card h3 {
+    font-size: 26px;
+    line-height: 1.2;
+  }
+
+  .kasodi-product-page .product-final-cta {
+    padding: 60px 5%;
+  }
+
+  .kasodi-product-page .product-final-cta h2 {
+    margin-bottom: 24px;
+  }
+
+  .kasodi-product-page .product-final-cta .product-shop-button {
+    width: 100%;
+    text-align: center;
+  }
+
+}
+
+
+/* =========================================================
+   DESKTOP — SECTION SPACING
+   ========================================================= */
+
+@media (min-width: 901px) {
+
+  /* Header → Breadcrumbs */
+
+  .kasodi-product-page .product-breadcrumb {
+    padding-top: 24px;
+    padding-bottom: 4px;
+  }
+
+  /* Breadcrumbs → Product Hero */
+
+  .kasodi-product-page .product-detail-hero {
+    padding-top: 24px;
+  }
+
+  /* Care → Style it with */
+
+  .kasodi-product-page .product-care {
+    padding-bottom: 24px;
+  }
+
+  .kasodi-product-page .styling-ideas {
+    padding-top: 36px;
+    padding-bottom: 28px;
+  }
+
+  /* Style it with → Continue Exploring */
+
+  .kasodi-product-page .styling-card {
+    padding-bottom: 16px;
+  }
+
+  .kasodi-product-page .continue-exploring {
+    padding-top: 32px;
+  }
+
+}
