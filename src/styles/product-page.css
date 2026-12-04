@@ -277,3 +277,15 @@
   }
 
 }
+/* =========================================================
+   DESKTOP — SELUA RELATED PRODUCT IMAGE
+   ========================================================= */
+
+@media (min-width: 901px) {
+
+  .kasodi-product-page .continue-exploring
+  img[src$="kave-home-selua-gold-stainless-steel-cutlery-set.avif"] {
+    object-position: center 25%;
+  }
+
+}
