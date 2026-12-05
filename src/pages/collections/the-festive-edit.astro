@@ -1,0 +1,426 @@
+---
+import '../../styles/global.css';
+import '../../styles/festive-edit.css';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import Analytics from '../../components/Analytics.astro';
+
+const title = 'The Festive Edit — Christmas Collection | KASODI';
+
+const description =
+  'Discover The Festive Edit by KASODI: timeless Christmas tableware, elegant glassware, embroidered linens and thoughtfully curated festive decorations.';
+
+const canonicalUrl =
+  'https://kasodi.com/collections/the-festive-edit/';
+
+const heroImage =
+  '/images/collections/the-festive-edit/the-festive-edit-hero.webp';
+
+const sections = [
+  {
+    id: 'christmas-table',
+    eyebrow: '01 · TIMELESS TRADITIONS',
+    title: 'The Christmas Table',
+    description:
+      'Nostalgic details, festive porcelain and treasured traditions. Discover the charm of the Toy’s Delight collection by Villeroy & Boch, thoughtfully selected for memorable Christmas gatherings.',
+    products: [
+      {
+        name: 'Toy’s Delight Anniversary Christmas Plate Set',
+        brand: 'Villeroy & Boch',
+        image: '/images/tableware/villeroy-boch-toys-delight-anniversary-plate-set.webp',
+        href: '/kitchen/tableware/villeroy-boch-toys-delight-anniversary-plate-set/',
+        credit: 'AI-generated visual · KASODI',
+      },
+      {
+        name: 'Toy’s Delight Christmas Dinner Plate',
+        brand: 'Villeroy & Boch',
+        image: '/images/tableware/villeroy-boch-toys-delight-dinner-plate.webp',
+        href: '/kitchen/tableware/villeroy-boch-toys-delight-dinner-plate/',
+        credit: 'AI-generated visual · KASODI',
+      },
+      {
+        name: 'Toy’s Delight Christmas Breakfast Set',
+        brand: 'Villeroy & Boch',
+        image: '/images/tableware/villeroy-boch-toys-delight-breakfast-set.webp',
+        href: '/kitchen/tableware/villeroy-boch-toys-delight-breakfast-set/',
+        credit: 'AI-generated visual · KASODI',
+      },
+      {
+        name: 'Toy’s Delight Christmas Tree Serving Bowl Set',
+        brand: 'Villeroy & Boch',
+        image: '/images/tableware/villeroy-boch-toys-delight-christmas-tree-bowl-set.webp',
+        href: '/kitchen/tableware/villeroy-boch-toys-delight-christmas-tree-bowl-set/',
+        credit: 'AI-generated visual · KASODI',
+      },
+      {
+        name: 'Toy’s Delight Christmas Sauce Set',
+        brand: 'Villeroy & Boch',
+        image: '/images/tableware/villeroy-boch-toys-delight-christmas-sauce-set.webp',
+        href: '/kitchen/tableware/villeroy-boch-toys-delight-christmas-sauce-set/',
+        credit: 'AI-generated visual · KASODI',
+      },
+      {
+        name: 'Toy’s Delight Beer Glasses',
+        brand: 'Villeroy & Boch',
+        image: '/images/kitchen/glassware/villeroy-boch-toys-delight-beer-glasses.webp',
+        href: '/kitchen/glassware/villeroy-boch-toys-delight-beer-glasses/',
+        credit: 'AI-generated visual · KASODI',
+      },
+    ],
+  },
+  {
+    id: 'festive-hosting',
+    eyebrow: '02 · BEAUTIFULLY GATHERED',
+    title: 'The Art of Festive Hosting',
+    description:
+      'Natural textures, golden accents and beautifully crafted table essentials. Thoughtful pieces that bring warmth and understated elegance to every festive gathering, and remain beautiful long after Christmas.',
+    products: [
+      {
+        name: 'Selua Gold Stainless Steel Cutlery Set',
+        brand: 'Kave Home',
+        image: '/images/kitchen/kave-home-selua-gold-stainless-steel-cutlery-set.avif',
+        href: '/kitchen/selua-gold-stainless-steel-cutlery-set/',
+        credit: 'Image: Kave Home',
+      },
+      {
+        name: 'Grand Royal Water Glasses',
+        brand: 'Villeroy & Boch',
+        image: '/images/kitchen/glassware/villeroy-boch-grand-royal-water-glasses-card.webp',
+        href: '/kitchen/glassware/villeroy-boch-grand-royal-water-glasses/',
+        credit: 'AI-generated visual · KASODI',
+      },
+      {
+        name: 'Oreti Embroidered Cotton & Linen Tablecloth',
+        brand: 'Kave Home',
+        image: '/images/tableware/kave-home-oreti-embroidered-cotton-linen-tablecloth.avif',
+        href: '/kitchen/tableware/oreti-embroidered-cotton-linen-tablecloth/',
+        credit: 'Image: Kave Home',
+      },
+      {
+        name: 'Lerava Burgundy Cotton Placemats',
+        brand: 'Kave Home',
+        image: '/images/tableware/kave-home-lerava-burgundy-cotton-placemats.avif',
+        href: '/kitchen/tableware/lerava-burgundy-cotton-placemats/',
+        credit: 'Image: Kave Home',
+      },
+      {
+        name: 'Varla Beige Ceramic Dessert Plate',
+        brand: 'Kave Home',
+        image: '/images/tableware/kave-home-varla-beige-ceramic-dessert-plate.avif',
+        href: '/kitchen/tableware/varla-beige-ceramic-dessert-plate/',
+        credit: 'Image: Kave Home',
+      },
+      {
+        name: 'Varla Small Beige Ceramic Bowl',
+        brand: 'Kave Home',
+        image: '/images/tableware/kave-home-varla-small-beige-ceramic-bowl.avif',
+        href: '/kitchen/tableware/varla-small-beige-ceramic-bowl/',
+        credit: 'Image: Kave Home',
+      },
+      {
+        name: 'Varla Beige Ceramic Serving Tray',
+        brand: 'Kave Home',
+        image: '/images/tableware/kave-home-varla-beige-ceramic-tray.avif',
+        href: '/kitchen/tableware/varla-beige-ceramic-tray/',
+        credit: 'Image: Kave Home',
+      },
+      {
+        name: 'White Ruffled Linen Round Tablecloth',
+        brand: 'Linen Couture',
+        image: '/images/tableware/linen-couture-white-ruffled-round-tablecloth.webp',
+        href: '/kitchen/tableware/white-ruffled-linen-round-tablecloth/',
+        credit: 'Image: Linen Couture · AI-adapted',
+      },
+    ],
+  },
+  {
+    id: 'festive-decor',
+    eyebrow: '03 · THE LITTLE DETAILS',
+    title: 'Festive Finishing Touches',
+    description:
+      'A soft festive glow, delicate ornaments and understated decorative details. Beautiful finishing touches for a Christmas home that feels warm, welcoming and effortlessly elegant.',
+    products: [
+      {
+        name: 'Bria Gold LED Christmas Wreath',
+        brand: 'Kave Home',
+        image: '/images/home-decor/kave-home-bria-gold-led-christmas-wreath.avif',
+        href: '/home-decor/bria-gold-led-christmas-wreath/',
+        credit: 'Image: Kave Home',
+      },
+      {
+        name: 'Irlo White Glass Christmas Baubles',
+        brand: 'Kave Home',
+        image: '/images/home-decor/kave-home-irlo-white-glass-christmas-baubles.avif',
+        href: '/home-decor/irlo-white-glass-christmas-baubles/',
+        credit: 'Image: Kave Home',
+      },
+    ],
+  },
+];
+
+const allProducts = sections.flatMap(section => section.products);
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'CollectionPage',
+      '@id': `${canonicalUrl}#webpage`,
+      name: 'The Festive Edit',
+      description,
+      url: canonicalUrl,
+      inLanguage: 'en',
+      image: `https://kasodi.com${heroImage}`,
+      mainEntity: {
+        '@id': `${canonicalUrl}#collection`,
+      },
+      breadcrumb: {
+        '@id': `${canonicalUrl}#breadcrumb`,
+      },
+    },
+    {
+      '@type': 'ItemList',
+      '@id': `${canonicalUrl}#collection`,
+      name: 'The Festive Edit — Christmas Collection',
+      numberOfItems: allProducts.length,
+      itemListElement: allProducts.map((product, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: product.name,
+        url: `https://kasodi.com${product.href}`,
+      })),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${canonicalUrl}#breadcrumb`,
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://kasodi.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'The Festive Edit',
+          item: canonicalUrl,
+        },
+      ],
+    },
+  ],
+};
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content="index, follow" />
+
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="KASODI" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={`https://kasodi.com${heroImage}`} />
+    <meta property="og:image:alt" content="An AI-generated editorial Christmas tablescape with festive porcelain, glassware and candlelight." />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={`https://kasodi.com${heroImage}`} />
+
+    <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+
+    <Analytics />
+  </head>
+
+  <body>
+    <Header />
+
+    <main class="festive-page">
+
+      <nav class="festive-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">The Festive Edit</span>
+      </nav>
+
+      <!-- HERO -->
+
+      <section class="festive-hero">
+        <div class="festive-hero-heading">
+          <p class="festive-eyebrow">
+            KASODI · SEASONAL COLLECTION
+          </p>
+
+          <h1>The Festive Edit</h1>
+
+          <p class="festive-subtitle">
+            Timeless Christmas. Beautifully Curated.
+          </p>
+        </div>
+
+        <figure class="festive-hero-image">
+          <img
+            src={heroImage}
+            alt="AI-generated Christmas tablescape with festive porcelain, embroidered linen, golden cutlery, glassware and warm candlelight"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+            width="1646"
+            height="928"
+          />
+
+          <figcaption>
+            AI-generated editorial visual · KASODI
+          </figcaption>
+        </figure>
+
+        <div class="festive-intro">
+          <p class="festive-eyebrow">
+            A SEASON TO REMEMBER
+          </p>
+
+          <h2>Make the season beautifully yours.</h2>
+
+          <p>
+            Christmas is found in the little things: a thoughtfully
+            laid table, the warmth of candlelight, familiar traditions
+            and moments shared with the people we love.
+          </p>
+
+          <p>
+            The Festive Edit brings together timeless porcelain,
+            elegant glassware, natural textiles and delicate
+            decorations for a celebration that feels personal,
+            welcoming and quietly luxurious.
+          </p>
+
+          <a class="festive-button" href="#christmas-table">
+            Explore the Festive Edit
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- SECTION NAVIGATION -->
+
+      <nav class="festive-section-nav" aria-label="Explore the collection">
+        <a href="#christmas-table">The Christmas Table</a>
+        <a href="#festive-hosting">Festive Hosting</a>
+        <a href="#festive-decor">Finishing Touches</a>
+      </nav>
+
+      <p class="festive-disclosure">
+        KASODI independently curates products we love.
+        Some product pages contain affiliate links, through which
+        we may earn a commission at no additional cost to you.
+        AI-generated visuals are illustrative and may differ from
+        the original products.
+      </p>
+
+      <!-- COLLECTION SECTIONS -->
+
+      {sections.map(section => (
+        <section
+          class="festive-section"
+          id={section.id}
+          aria-labelledby={`${section.id}-title`}
+        >
+          <div class="festive-section-heading">
+            <p class="festive-eyebrow">
+              {section.eyebrow}
+            </p>
+
+            <h2 id={`${section.id}-title`}>
+              {section.title}
+            </h2>
+
+            <p class="festive-section-description">
+              {section.description}
+            </p>
+          </div>
+
+          <div class="festive-grid">
+            {section.products.map(product => (
+              <article class="festive-product">
+
+                <a
+                  class="festive-product-image"
+                  href={product.href}
+                  aria-label={`Discover ${product.name}`}
+                >
+                  <img
+                    src={product.image}
+                    alt={product.name}
+                    loading="lazy"
+                    decoding="async"
+                  />
+
+                  </a>
+
+<div class="festive-image-credit">
+  {product.credit || ''}
+</div>
+
+                <div class="festive-product-content">
+                  <p class="festive-brand">
+                    {product.brand}
+                  </p>
+
+                  <h3>
+                    <a href={product.href}>
+                      {product.name}
+                    </a>
+                  </h3>
+
+                  <a
+                    class="festive-discover"
+                    href={product.href}
+                    aria-label={`Discover ${product.name}`}
+                  >
+                    Discover <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+
+              </article>
+            ))}
+          </div>
+        </section>
+      ))}
+
+      <!-- FINAL EDITORIAL NOTE -->
+
+      <section class="festive-closing">
+        <p class="festive-eyebrow">
+          KASODI · THE ART OF CURATED LIVING
+        </p>
+
+        <h2>Celebrate beautifully.<br />Live thoughtfully.</h2>
+
+        <p>
+          Choose pieces that make the season meaningful,
+          create traditions worth keeping and bring a little
+          beauty to the everyday.
+        </p>
+
+        <a class="festive-button" href="/">
+          Explore more from KASODI
+          <span aria-hidden="true">→</span>
+        </a>
+      </section>
+
+    </main>
+
+    <Footer />
+  </body>
+</html>

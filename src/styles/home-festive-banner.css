@@ -1,0 +1,225 @@
+/* =========================================
+   KASODI — HOMEPAGE FESTIVE BANNER
+   ========================================= */
+
+.home-festive-banner {
+  --banner-burgundy: #702e36;
+  --banner-cream: #f7f3ed;
+  --banner-muted: #74685e;
+  --banner-gold: #c6ad8c;
+
+  box-sizing: border-box;
+  width: calc(100% - 64px);
+  max-width: 1440px;
+  margin: 56px auto 64px;
+  padding: 28px;
+
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  align-items: center;
+  gap: 36px;
+
+  background: var(--banner-cream);
+  border: 1px solid #e3d9cd;
+}
+
+/* Image */
+
+.home-festive-image {
+  min-width: 0;
+  margin: 0;
+}
+
+.home-festive-image a {
+  display: block;
+  overflow: hidden;
+}
+
+.home-festive-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.home-festive-image a:hover img {
+  transform: scale(1.015);
+}
+
+.home-festive-image figcaption {
+  position: static;
+  margin: 7px 0 0;
+  padding: 0;
+  background: transparent;
+  color: var(--banner-muted);
+  font-size: 10px;
+  font-style: italic;
+  line-height: 1.5;
+  text-align: left;
+}
+
+/* Editorial content */
+
+.home-festive-content {
+  min-width: 0;
+  padding: 24px 12px;
+  text-align: center;
+}
+
+.home-festive-eyebrow {
+  margin: 0 0 18px;
+  color: var(--banner-burgundy);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  line-height: 1.6;
+}
+
+.home-festive-content h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--banner-burgundy);
+  font-size: clamp(32px, 3.5vw, 56px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+}
+
+.home-festive-subtitle {
+  margin: 16px 0 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--banner-muted);
+  font-size: 17px;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.home-festive-divider {
+  display: block;
+  width: 44px;
+  height: 1px;
+  margin: 22px auto;
+  background: var(--banner-gold);
+}
+
+.home-festive-description {
+  max-width: 380px;
+  margin: 0 auto;
+  color: var(--banner-muted);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+/* Button */
+
+.home-festive-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 28px;
+  padding: 13px 22px;
+  border: 1px solid var(--banner-burgundy);
+  background: transparent;
+  color: var(--banner-burgundy);
+  text-decoration: none;
+  font-size: 13px;
+  line-height: 1.5;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.home-festive-button:hover {
+  background: var(--banner-burgundy);
+  color: #fff;
+}
+
+.home-festive-button:focus-visible {
+  outline: 2px solid var(--banner-burgundy);
+  outline-offset: 4px;
+}
+
+/* Tablet */
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .home-festive-banner {
+    width: calc(100% - 48px);
+    grid-template-columns: minmax(0, 1fr);
+    margin: 40px auto 48px;
+    padding: 24px;
+    gap: 12px;
+  }
+
+  .home-festive-content {
+    padding: 24px 16px 30px;
+  }
+
+  .home-festive-content h2 {
+    font-size: 44px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .home-festive-banner {
+    width: calc(100% - 32px);
+    grid-template-columns: minmax(0, 1fr);
+    margin: 32px auto 40px;
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .home-festive-content {
+    padding: 22px 10px 26px;
+  }
+
+  .home-festive-eyebrow {
+    font-size: 9px;
+    margin-bottom: 14px;
+  }
+
+  .home-festive-content h2 {
+    font-size: clamp(30px, 9vw, 40px);
+  }
+
+  .home-festive-subtitle {
+    font-size: 15px;
+    margin-top: 12px;
+  }
+
+  .home-festive-description {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .home-festive-divider {
+    width: 36px;
+    margin: 18px auto;
+  }
+
+  .home-festive-button {
+    margin-top: 22px;
+    padding: 12px 16px;
+    font-size: 12px;
+    gap: 12px;
+  }
+
+  .home-festive-image figcaption {
+    font-size: 9px;
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .home-festive-image img,
+  .home-festive-button {
+    transition: none;
+  }
+
+  .home-festive-image a:hover img {
+    transform: none;
+  }
+}
