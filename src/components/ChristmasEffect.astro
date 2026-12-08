@@ -1,0 +1,280 @@
+---
+const particles = Array.from({ length: 32 }, (_, i) => ({
+  type: i % 6 === 0 ? 'gift' : i % 3 === 0 || i % 5 === 0 ? 'star' : 'snowflake',
+  left: (i * 37.7 + 4) % 98,
+  size: 15 + (i * 7) % 16,
+  duration: 13 + (i * 3) % 12,
+  delay: -((i * 2.7) % 24),
+  drift: i % 2 === 0 ? 45 : -45,
+  opacity: 0.75 + (i % 5) * 0.05,
+}));
+---
+
+<div
+  id="kasodi-christmas-effect"
+  class="christmas-effect"
+  aria-hidden="true"
+  hidden
+>
+  {particles.map((particle) => (
+    <span
+      class:list={['christmas-particle', particle.type]}
+      style={`
+        --left: ${particle.left}%;
+        --size: ${particle.size}px;
+        --duration: ${particle.duration}s;
+        --delay: ${particle.delay}s;
+        --drift: ${particle.drift}px;
+        --opacity: ${particle.opacity};
+      `}
+    >
+      {particle.type === 'gift' ? (
+        <svg viewBox="0 0 32 32" fill="none">
+          <rect
+            x="5"
+            y="13"
+            width="22"
+            height="16"
+            rx="1.5"
+            fill="#782D3B"
+          />
+          <rect
+            x="3"
+            y="9"
+            width="26"
+            height="6"
+            rx="1.5"
+            fill="#963E4B"
+          />
+          <path
+            d="M16 9V29"
+            stroke="#DDB76B"
+            stroke-width="3"
+          />
+          <path
+            d="M16 9C5 9 6 0 11 4C14 6 16 9 16 9ZM16 9C27 9 26 0 21 4C18 6 16 9 16 9Z"
+            stroke="#DDB76B"
+            stroke-width="2"
+          />
+        </svg>
+      ) : particle.type === 'star' ? (
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M12 0L14.8 8.5L24 12L14.8 15.5L12 24L9.2 15.5L0 12L9.2 8.5Z"
+            fill="currentColor"
+          />
+        </svg>
+      ) : (
+        <span class="snowflake-symbol">❄</span>
+      )}
+    </span>
+  ))}
+</div>
+
+<button
+  id="kasodi-christmas-toggle"
+  class="christmas-toggle"
+  type="button"
+  aria-label="Pause festive animation"
+  aria-pressed="false"
+  title="Pause festive animation"
+  hidden
+>
+  <span aria-hidden="true">❄</span>
+</button>
+
+<script>
+  const effect = document.getElementById('kasodi-christmas-effect');
+  const toggle = document.getElementById('kasodi-christmas-toggle');
+
+  if (effect && toggle) {
+    const now = new Date();
+    const month = now.getMonth();
+    const day = now.getDate();
+
+    const festiveSeason =
+      month === 11 || (month === 0 && day <= 6);
+
+    const reducedMotion = window.matchMedia(
+      '(prefers-reduced-motion: reduce)'
+    );
+
+    if (festiveSeason && !reducedMotion.matches) {
+      effect.hidden = false;
+      toggle.hidden = false;
+
+      let paused = false;
+
+      try {
+        paused =
+          sessionStorage.getItem('kasodi-christmas-paused') === 'true';
+      } catch {}
+
+      const updateEffect = () => {
+        effect.classList.toggle('is-paused', paused);
+
+        toggle.setAttribute('aria-pressed', String(paused));
+
+        const label = paused
+          ? 'Resume festive animation'
+          : 'Pause festive animation';
+
+        toggle.setAttribute('aria-label', label);
+        toggle.setAttribute('title', label);
+      };
+
+      updateEffect();
+
+      toggle.addEventListener('click', () => {
+        paused = !paused;
+
+        try {
+          sessionStorage.setItem(
+            'kasodi-christmas-paused',
+            String(paused)
+          );
+        } catch {}
+
+        updateEffect();
+      });
+    }
+  }
+</script>
+
+<style>
+  .christmas-effect {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 100;
+  }
+
+  .christmas-effect[hidden],
+  .christmas-toggle[hidden] {
+    display: none;
+  }
+
+  .christmas-particle {
+    position: absolute;
+    top: -40px;
+    left: var(--left);
+    width: var(--size);
+    height: var(--size);
+    opacity: var(--opacity);
+    animation: christmas-fall var(--duration) linear infinite;
+    animation-delay: var(--delay);
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .christmas-particle svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .christmas-particle.star {
+    color: #BF9145;
+    filter: drop-shadow(0 1px 2px rgba(120, 85, 30, 0.18));
+  }
+
+  .christmas-particle.gift {
+    filter: drop-shadow(0 1px 2px rgba(70, 30, 25, 0.2));
+  }
+
+  .christmas-particle.snowflake {
+    color: #D0DFE7;
+    font-size: var(--size);
+    line-height: 1;
+    text-shadow:
+      0 0 1px #8098A6,
+      0 1px 3px rgba(100, 125, 145, 0.45);
+  }
+
+  .snowflake-symbol {
+    font-variant-emoji: text;
+  }
+
+  .christmas-effect.is-paused .christmas-particle {
+    animation-play-state: paused;
+    visibility: hidden;
+  }
+
+  .christmas-toggle {
+    position: fixed;
+    bottom: 24px;
+    left: 24px;
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    display: grid;
+    place-items: center;
+    border: 1px solid #D6C7AF;
+    border-radius: 50%;
+    background: #FAF7F0;
+    color: #9B8055;
+    font-size: 19px;
+    cursor: pointer;
+    z-index: 101;
+    transition: background 0.2s ease;
+  }
+
+  .christmas-toggle:hover {
+    background: #EDE4D5;
+  }
+
+  .christmas-toggle[aria-pressed="true"] {
+    opacity: 0.5;
+  }
+
+  .christmas-toggle:focus-visible {
+    outline: 2px solid #9B8055;
+    outline-offset: 3px;
+  }
+
+  @keyframes christmas-fall {
+    from {
+      transform: translate3d(0, -20px, 0) rotate(0deg);
+    }
+
+    to {
+      transform: translate3d(
+        var(--drift),
+        calc(100vh + 80px),
+        0
+      ) rotate(180deg);
+    }
+  }
+
+  @media (max-width: 767px) {
+    .christmas-particle:nth-child(3n):not(.gift),
+    .christmas-particle:nth-child(4n):not(.gift) {
+      display: none;
+    }
+
+    .christmas-particle {
+      width: calc(var(--size) * 0.8);
+      height: calc(var(--size) * 0.8);
+    }
+
+    .christmas-particle.snowflake {
+      font-size: calc(var(--size) * 0.8);
+    }
+
+    .christmas-toggle {
+      bottom: 16px;
+      left: 16px;
+      width: 30px;
+      height: 30px;
+      font-size: 16px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .christmas-effect,
+    .christmas-toggle {
+      display: none !important;
+    }
+  }
+</style>
